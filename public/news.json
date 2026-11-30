@@ -1,380 +1,460 @@
 {
-  "lastUpdated": "2026-11-29T22:30:57.820Z",
+  "lastUpdated": "2026-11-30T06:39:45.406Z",
   "items": [
     {
-      "title": "[단독] 삼성전자, CTO 직속 헬스AI그룹 신설…로봇·AI 선행연구도 재편",
-      "link": "https://www.fnnews.com/news/202611291139136163",
-      "description": "갤럭시 워치와 갤럭시 링 등 웨어러블 기기와 삼성 헬스 애플리케이션(앱)을 중심으로 건강 관리 서비스를 확대해 온 삼성전자가 헬스 분야 인공지능(AI) 선행기술을 개발할 별도 조직을 둔 것이다. 이번 정기...",
-      "pubDate": "Mon, 30 Nov 2026 06:29:00 +0900",
-      "relativeTime": "1시간 전",
+      "title": "[단독] 'AI교육' 교육부 연수, 경품 추첨에 '스벅' 상품 돈 잔치 논란",
+      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289833&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "description": "ⓒ 윤근혁 교육부가 연 인공지능(AI) 교육 관련 교원 대상 성과공유회(연수)에서 '번호 뽑기'로 경품을 추첨하고 상품으로 '스타벅스 커피' 상품권을 줬다. 그동안 '인공지능(AI) 교육 관련 수천억대의 디지털 특별교부금을...",
+      "pubDate": "Mon, 30 Nov 2026 15:21:00 +0900",
+      "relativeTime": "방금 전",
       "hot": true
     },
     {
-      "title": "美SAT 시행기관도 해킹… 중국어 기반 AI 이용 공격 정황",
-      "link": "https://www.kmib.co.kr/article/20261130500034",
-      "description": "이번 해킹 공격에는 중국어 기반 오픈소스 인공지능(AI) 도구인 아르텍스(ARTEX)가 사용된 것으로 보인다고 리치 대변인은 전했다. 한국의 금융권 연쇄 해킹에도 악용된 정황이 있는 아르텍스는 중국 AI 모델...",
-      "pubDate": "Mon, 30 Nov 2026 05:50:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": true
-    },
-    {
-      "title": "트럼프 \"'SI' 용어사용, 증권거래위가 곧 의무화할것…언론 아직도 'AI'\"",
-      "link": "https://www.newsis.com/view/NISX20261130_0003887881",
-      "description": "도널드 트럼프 미국 대통령이 자신이 인공지능(AI)의 대체어로 띄운 용어인 초지능(SI·Super Intelligence) 사용을 정부 차원에서 강제하겠다고 밝혔다. 트럼프 대통령은 29일(현지 시간) 소셜미디어 트루스소셜에...",
-      "pubDate": "Mon, 30 Nov 2026 02:55:00 +0900",
+      "title": "네이버클라우드, 해군 데이터에 AI 입힌다…작전·구조 지원",
+      "link": "https://www.hankyung.com/article/202611308178i",
+      "description": "네이버클라우드가 해군이 보유한 해양 데이터를 인공지능(AI)으로 분석해 작전 의사결정과 수색구조를 지원하는 기술 개발에 나선다. 서로 다른 정보체계에 흩어진 데이터를 통합해 해양 작전의 효율성과 안전성을...",
+      "pubDate": "Mon, 30 Nov 2026 10:55:00 +0900",
       "relativeTime": "4시간 전",
       "hot": true
     },
     {
-      "title": "'AI' 대신 'SI' 쓰자는 트럼프, 美증권거래위 통해 기업 압박",
-      "link": "https://www.yna.co.kr/view/AKR20261130000600071?input=1195m",
-      "description": "\"증권거래위원장, SI 용어 사용 의무화할 것\"…기업에 지침 가능성 홍정규 특파원 = 도널드 트럼프 미국 대통령이 인공지능(AI·Artificial Intelligence)을 슈퍼지능(SI·Super Intelligence)으로 바꿔 부르도록 기업들을 압박할...",
-      "pubDate": "Mon, 30 Nov 2026 00:43:00 +0900",
+      "title": "빗썸, AI 투자정보 서비스 PC로 확대…투자자 정보 접근성 강화",
+      "link": "https://www.newsis.com/view/NISX20261130_0003888214",
+      "description": "디지털자산거래소 빗썸이 통합 인공지능(AI) 투자정보 서비스 '빗썸 AI'의 지원 환경을 PC 버전으로 확대했다고 30일 밝혔다. 기존 모바일 앱 환경에서 제공되던 서비스를 PC 환경까지 넓혀 이용자의 투자 정보 접근성을...",
+      "pubDate": "Mon, 30 Nov 2026 09:36:00 +0900",
       "relativeTime": "6시간 전",
       "hot": true
     },
     {
-      "title": "국민성장펀드, 새만금 AI 사업 등 5건에 4조3000억원 지원 승인",
-      "link": "https://www.chosun.com/economy/stock-finance/2026/11/29/XOE765V5BVABVFZSHVGRGKOVJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "description": "3줄 요약 ㆍ현대차그룹 GPU 도입 사업에 2조2000억원 투입 ㆍ대한항공·두산·HD하이드로젠 시설 확충 및 투자 ㆍ올해 승인액 28조3000억원…30조원 목표 달성 전망 국민성장펀드가 현대차그룹의 새만금 인공지능(AI)...",
-      "pubDate": "Sun, 29 Nov 2026 12:02:00 +0900",
-      "relativeTime": "19시간 전",
+      "title": "구글 AI 수장 \"최근 성능 개선은 AI 스스로 이룬 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261130023600009?input=1195m",
+      "description": "\"대부분 작업에서 인간과 대등하거나 능가하는 AGI 구축이 목표\" 구글 딥마인드 수장이 최근 성능 개선과 모델 출시 주기 단축의 비결로 \"인공지능(AI)이 스스로를 업그레이드하는 재귀적 자기개선(Recursive self-improvement....",
+      "pubDate": "Mon, 30 Nov 2026 08:41:00 +0900",
+      "relativeTime": "6시간 전",
       "hot": true
     },
     {
-      "title": "전국 법관대표들 오늘 집결…조희대 탄핵 중단 촉구안 나올까",
-      "link": "https://www.ngonews.kr/news/articleView.html?idxno=244556",
-      "description": "회의에 사전 상정된 안건은 재판소원 제도에 관한 입장 표명, 인공지능(AI)을 활용한 무분별한 서면 제출에 대한 대응 방안, 법왜곡죄 대응 방안, 법관대표회의 발전과 신뢰 확보를 위한 의안 등 4건이다. 여기에 조 대법원장...",
-      "pubDate": "Mon, 30 Nov 2026 07:30:00 +0900",
+      "title": "커닝논란 AI 안경, 미국에서도 골머리",
+      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233613",
+      "description": "한국의 각종 시험에서 '커닝 논란'을 촉발한 인공지능(AI) 스마트 안경이 원조 격인 미국에서도 골치 아픈 문제로 떠올랐습니다. 월스트리트저널(WSJ)은 현지시각 29일 '스마트 안경이 일터로 오고 있다. 당신의 사무실은...",
+      "pubDate": "Mon, 30 Nov 2026 08:07:00 +0900",
+      "relativeTime": "7시간 전",
+      "hot": true
+    },
+    {
+      "title": "서울 중구의회, 행정사무감사 마무리…구정 개선 촉구",
+      "link": "https://www.fntimes.com/html/view.php?ud=202611301517316692b372994c95_18",
+      "description": "직원 전문교육 확대와 의정활동 지원을 위한 인공지능(AI) 활용 방안도 논의했다. 정책지원관 등 지원인력의 적기 채용·배치도 주문했다. 의원들의 주요 행사에 대한 사진·영상 촬영 지원체계 개선도 요구했다. 입법...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "한국은행, 내년 성장률 4.1% 전망…반도체 호황에도 자영업 소득 뒷걸음",
-      "link": "https://www.newswhoplus.com/news/articleView.html?idxno=75717",
-      "description": "내년에도 인공지능(AI) 투자 확대에 힘입어 반도체 수요가 견조한 증가세를 유지할 것으로 예상했다. 재화수출 증가율 전망치는 4.6%에서 8.0%로, 설비투자는 4.7%에서 7.2%로 상향 조정했다. 건설투자 전망도 1.9%에서 2.4...",
-      "pubDate": "Mon, 30 Nov 2026 07:30:00 +0900",
+      "title": "심플랫폼, 국가AI전략위 간담회 참석",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888657",
+      "description": "| 서울=한스경제 김종효 기자 | 피지컬 AI 전문기업 심플랫폼(이 30일 충북 청주시 심텍에서 개최된 국가인공지능전략위원회 기업간담회에 자리해 제조 현장 내 인공지능 전환(AX) 확산 방안을 다뤘다. 하정우...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "AI 콘텐츠 '식별 기술' 강화하는 플랫폼들...왜?",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718793",
-      "description": "국내에서는 지난 1월 AI 기본법이 시행되면서 생성형 AI 제품·서비스를 제공하는 사업자에게 AI 생성물 표시 의무가 부과됐다. 다만 워터마크 기반 식별 기술만으로 모든 AI 생성물을 구별하기는 어렵다. AI 생성 여부와...",
-      "pubDate": "Mon, 30 Nov 2026 07:30:00 +0900",
+      "title": "인천, 글로벌 AI 허브 유치전 본격화… 국제기구·산학연 손잡고 총력전",
+      "link": "https://biz.heraldcorp.com/article/10954209?ref=naver",
+      "description": "인천시가 국제기구와 정부, 산업계, 학계가 참여하는 글로벌 인공지능(AI) 협력 거점 확보를 위해 지역 역량을 결집하고 본격적인 유치전에 나섰다. 정부의 ‘글로벌 인공지능(AI) 허브’ 입지 선정 공모를 앞두고 인천의...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "진화하는 ESS, 전력망 핵심 인프라로…K-배터리 업계 대응 주목",
-      "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17587",
-      "description": "재생에너지 확대와 인공지능(AI) 데이터센터의 전력 수요 증가로 전력 공급의 유연성을 확보하는 일이 중요해진 데 따른 변화다. ESS의 기술적 진화도 이어지고 있다. 저장한 전력을 공급하는 기능을 넘어...",
-      "pubDate": "Mon, 30 Nov 2026 07:28:00 +0900",
+      "title": "'아메리칸 학원' 이민진 \"스펙보다 지혜를 쌓게 하는 교육 필요\"",
+      "link": "https://www.hankyung.com/article/202611309049i",
+      "description": "모든 시험 문제를 단번에 풀어버릴 정도로 인공지능(AI)이 고도화된 가운데, 아이들에게 가르쳐야 할 ‘지혜’가 무엇인지 묻는 질문에 대한 답이다. 은 1990년대부터 2008년 글로벌 금융위기가 터지기 직전까지 한국과 호주...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "트럼프 “블랙웰 구식으로 만들 신제품 2종 곧 나올 것”",
-      "link": "https://www.sedaily.com/article/20120413?ref=naver",
-      "description": "도널드 트럼프 미국 대통령이 젠슨 황 엔비디아 최고경영자(CEO)가 곧 새로운 인공지능(AI) 반도체를 발표할 예정이라고 밝혔다. 트럼프 대통령은 29일(현지 시간) 워싱턴DC에 도착해 기자들과 만나 “젠슨은 (최첨단 AI 칩)...",
-      "pubDate": "Mon, 30 Nov 2026 07:28:00 +0900",
+      "title": "이화여대, '2027학년도 수시 논술고사' 실시…응시자 1만781명 몰려",
+      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142116",
+      "description": "특히 올해 고사장에서는 인공지능(AI) 등을 이용한 부정행위를 막기 위해 와이파이 차단과 좌석 즉석 배정 등 강화된 보안 절차가 적용됐다. 시험 첫날인 28일에는 인문계열 논술고사가 진행됐다. 오전 인문Ⅰ 유형...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "명지대, 생성형 인공지능 활용 청년 취업역량 강화",
-      "link": "https://www.naeil.com/news/read/610470?ref=naver",
-      "description": "명지대학교가 생성형 인공지능(AI)을 활용해 청년들이 취업에 필요한 정보를 수집·분석하고 지원 직무에 맞는 취업전략을 수립할 수 있도록 실무교육을 진행했다. 명지대 MJ대학일자리플러스센터는 지난 7일...",
-      "pubDate": "Mon, 30 Nov 2026 07:28:00 +0900",
+      "title": "그라비티, 라그나로크 IP에 AI 접목…캐주얼 전략 게임 개발",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509606",
+      "description": "사진=그라비티 그라비티가 라그나로크 지식재산권(IP)에 인공지능(AI)을 접목한 신작을 선보인다. 그라비티는 루미웨이브 산하 개발사 로즈우드스튜디오를 통해 캐주얼 전략 게임 '라그나로크 몬스터 마블'의 개발 및...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "한국 '커닝 논란' 부른 스마트 안경, 미국 일터에서도 골머리",
-      "link": "https://news.jtbc.co.kr/article/NB12330419?influxDiv=NAVER",
-      "description": "한국 각종 시험에서 '커닝 논란'을 불러온 인공지능(AI) 스마트 안경이 미국 기업과 공공기관에서도 새로운 골칫거리로 떠올랐습니다. 월스트리트저널(WSJ)은 현지시간 29일 '스마트 안경이 일터로 오고 있다. 당신의...",
-      "pubDate": "Mon, 30 Nov 2026 07:28:00 +0900",
+      "title": "KT, GPU 한 장으로 구동하는 ‘믿:음 K 3.0 Pro’ 공개…기업 AI 공략",
+      "link": "https://www.kukinews.com/article/view/kuk202611300160",
+      "description": "쿠키뉴스=이혜민 기자 | KT가 그래픽처리장치(GPU) 한 장으로 구동할 수 있는 인공지능(AI) 모델 ‘믿:음 K 3.0 Pro’를 공개했다. 복잡한 문제를 풀고 외부 도구를 활용해 업무를 수행하는 능력을 높이면서 기업의 운영...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "구형 RSA-1024 약점 찾은 구글 딥마인드… AI발 보안 대격변에 국내외 보...",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509381",
-      "description": "인공지능(AI)이 현대 인터넷과 금융 보안의 근간인 'RSA-2048' 암호화 체계를 해독할 수 있는 수학적 돌파구를 마련했다는 미확인 루머가 확산하면서 글로벌 가상자산과 금융시장이 술렁이고 있다. 사안의 파장이...",
-      "pubDate": "Mon, 30 Nov 2026 07:26:00 +0900",
+      "title": "네이버클라우드, 해군·한남대와 맞손…AI로 해양정보 관리한다",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509634",
+      "description": "사진=네이버클라우드 네이버클라우드가 해군의 해양정보 관리와 수색구조 지원에 인공지능(AI) 기술을 접목한다. 네이버클라우드는 해군 해양정보단, 한남대학교 국가 MDA 연구센터와 '해군 해양영역인식(MDA) 및 AI...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "경기도, 네이버부동산에 '경기 안심 부동산' 참여 중개사무소 표시",
-      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447899",
-      "description": "이용자는 네이버부동산에서 매물을 검색한 뒤 공인중개사무소 상세 화면에 접속하면 사무소 명칭 아래 'AI(인공지능)분석' 문구와 '경기 안심 부동산' 참여 로고를 확인할 수 있다. 이용자가 해당 공인중개사에게 관심...",
-      "pubDate": "Mon, 30 Nov 2026 07:26:00 +0900",
+      "title": "광명시, 공공주차장 25곳서 전기차 화재 24시간 감시",
+      "link": "http://www.metroseoul.co.kr/article/20261130500431",
+      "description": "/ 광명시 제공 광명시가 12월 1일부터 공공시설 옥내외 주차장 25곳의 전기차 전용주차구역에서 인공지능(AI) 기반 화재감지 시스템을 가동한다. 시는 열화상카메라 47대를 활용해 배터리 온도 변화와 불꽃, 연기 등 화재...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "오늘 전국법관대표회의…조희대 탄핵 입장 여부 촉각",
-      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562197",
-      "description": "상정 안건은 재판소원제도 관련 입장 표명과 인공지능(AI)을 이용한 무분별한 서면 제출 등에 대한 대응 방안, 법왜곡죄 대응 방안, 전국법관대표회의 발전과 신뢰 확보 등 4가지로 전해졌습니다. 조 대법원장 탄핵 추진과...",
-      "pubDate": "Mon, 30 Nov 2026 07:25:00 +0900",
+      "title": "기계설비건설협회·SH 서울시회, 시공 품질·안전 강화 맞손",
+      "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53043",
+      "description": "이번 협약에 따라 양 기관은 △인공지능(AI)·스마트 기술을 활용한 기계설비공사의 시공 품질 및 안전관리 강화를 위한 공동 연구 △AI 기반 공공주택 유지관리자 교육 및 기술 지원을 통한 전문인력 양성 △기계설비산업...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "경기도, 12월부터 '경기 안심 부동산' 참여업소 표시 서비스",
-      "link": "https://view.asiae.co.kr/article/2026113007243112107",
-      "description": "이용자는 네이버부동산에서 매물을 검색하다가 공인중개사무소 상세 화면에 들어가면 사무소명 아래 'AI(인공지능)분석' 문구와 '경기 안심 부동산' 참여 로고를 확인할 수 있다. 로고를 누르면 참여 스티커 이미지와 함께...",
-      "pubDate": "Mon, 30 Nov 2026 07:24:00 +0900",
+      "title": "타임X AI, 최대주주 변경",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888667",
+      "description": "| 서울=한스경제 김종효 기자 | 타임X AI는 최대주주가 유한회사 휴먼데이타 외 2인으로 바뀌면서 도심형 인공지능(AI) 데이터센터 중심의 신사업을 본격 추진하고 기존 바이오 사업 경쟁력 강화에 나선다고 30일...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "美 자산운용사 \"AI 장기적 전망 밝지만 당분간 변동성 이어갈 것\"",
-      "link": "https://biz.sbs.co.kr/article_hub/20000349602?division=NAVER",
-      "description": "프린시펄 자산운용의 시마 샤 수석 글로벌 전략가는 현지시간 25일 블룸버그와의 인터뷰에서 \"인공지능(AI)의 장기적인 전망은 밝지만 당분간은 변동성을 이어갈 것\"이라고 경고했습니다. 샤 전략가는 \"앞으로 시장은...",
-      "pubDate": "Mon, 30 Nov 2026 07:23:00 +0900",
+      "title": "\"반도체로 번 돈, 국민배당\"…김민석, 'K-보너스' 제안(종합)",
+      "link": "https://www.fnnews.com/news/202611301517267318",
+      "description": "인공지능(AI) 기술 발전과 산업구조 변화에 대응해 중산층과 서민을 위한 민생안정 정책을 마련해야 한다는 취지였다. 이번 국민배당 제안은 반도체 호황에 따른 경제적 성과의 배분 문제를 보다 구체적으로 꺼내든...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "젠슨황 증언 벼르는 美의회 대중 매파…여야, 청문회 앞두고 협공",
-      "link": "https://biz.heraldcorp.com/article/10953147?ref=naver",
-      "description": "이번 119대 의회를 끝으로 은퇴하는 매콜 의원은 황 CEO가 “앨리스 황의 가짜 회사에 수백억 달러의 첨단 인공지능(AI) 칩을 판매함으로써 우리 국가안보에 충분히 피해를 줬다”고 했다. 그는 또한 “하원과 상원에는 나와...",
-      "pubDate": "Mon, 30 Nov 2026 07:22:00 +0900",
+      "title": "NH농협금융, 광주·전남에 금융허브…첨단산업에 돈 푼다",
+      "link": "https://www.mk.co.kr/article/12221733",
+      "description": "주요 지원 대상은 인공지능(AI)·반도체, 신재생에너지, 의료·백신, 철강 등이다. NH농협은행은 신용보증기금 특별출연을 통해 약 650억원 규모의 기업대출을 지원한다. NH농협손해보험은 기업성 보험을 확대하고...",
+      "pubDate": "Mon, 30 Nov 2026 15:38:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "금·비트코인·엔비디아 다 꺾일 때 홀로 89% 폭등… 월가 뒤집은 '구멍...",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509380",
-      "description": "올해 글로벌 금융시장에서 안전자산인 금과 대표 가상자산 비트코인, 인공지능(AI) 대장주 엔비디아까지 일제히 하락세를 면치 못하는 가운데, '구멍 뚫린 고무신'으로 유명한 미국 캐주얼 신발 기업 크록스(CROX)가...",
-      "pubDate": "Mon, 30 Nov 2026 07:22:00 +0900",
+      "title": "\"신산업선은 광주 미래 노선\"…연말 국가계획 반영 사활",
+      "link": "https://www.newsis.com/view/NISX20261130_0003889131",
+      "description": "800조원대 광주 반도체와 인공지능(AI), 미래차 산업 거점을 잇는 핵심교통망으로, 사업을 제안하고 키워온 정치권과 전남광주특별시가 국가계획 반영에 사활을 걸고 있다. 30일 지역 정가와 전남광주특별시에 따르면...",
+      "pubDate": "Mon, 30 Nov 2026 15:37:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "샤오펑, 휴머노이드 AI 아이언 상용화 일정 나왔다!",
-      "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63326",
-      "description": "중국 전기차 업체 샤오펑이 자체 개발한 인공지능(AI) 휴머노이드 로봇 아이언(IRON)의 상용화에 나선다. 내년 1분기 자사 직영 매장에서 시범 운영을 시작하고, 2분기에는 외부 기업 고객을 대상으로 정식 출시할 계획이다....",
-      "pubDate": "Mon, 30 Nov 2026 07:22:00 +0900",
+      "title": "NH농협은행, 은행권 최초 기업뱅킹 AI 에이전트 도입…기업금융 디지털...",
+      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749580",
+      "description": "NH농협은행이 생성형 인공지능(AI)을 활용해 기업고객의 금융정보 조회부터 분석까지 지원하는 서비스를 도입했다. 기존 메뉴 중심의 기업뱅킹 서비스를 대화형 인터페이스로 확장해 기업의 금융 업무 효율성을 높인다는...",
+      "pubDate": "Mon, 30 Nov 2026 15:37:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "11번가에서 주문했는데 알리가 배송?…오픈마켓 '우회 판매' 기승, 개인...",
-      "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769283",
-      "description": "▲생성형 AI로 만든 이미지 이커머스 업체들은 약관 및 운영정책을 통해 이같은 판매 행위를 제한하고 있다. 다만 실제 관리 방식은 구매자 신고와 민원 접수 이후 판매자의 위반 여부를 확인하는 데 상당 부분 의존하는...",
-      "pubDate": "Mon, 30 Nov 2026 07:14:00 +0900",
+      "title": "'두번째 시그널' 예고편, 조진웅 없고 김혜수·이제훈 남았다..안재홍 합...",
+      "link": "https://www.starnewskorea.com/broadcast-drama/2026/11/30/2026113015052134638",
+      "description": "또한, 제작진은 생성형 인공지능(AI)으로 조진웅을 교체하는 테스트도 진행했으나 \"연기 표현과 서사의 흐름을 자연스럽게 구현하는 데 한계가 있어 해당 기술의 최종 적용은 어려운 상황\"이라고 전했다. 한편 '두번째...",
+      "pubDate": "Mon, 30 Nov 2026 15:37:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "오늘 모이는 법관 대표들…'조희대 탄핵추진' 입장 나오나",
-      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233606",
-      "description": "인공지능(AI) 기술을 활용한 '가짜 판례' 등 무분별한 서면 제출 문제 대응책 등을 논의합니다. 여기에... 위협하는 도구로 사용될 수 있음을 깊이 우려하고, 제도의 본래 취지를 존중하는 책임 있는 태도를 엄중히 요구한다...",
-      "pubDate": "Mon, 30 Nov 2026 07:14:00 +0900",
+      "title": "쿠팡 과징금에 한미 시각차…“처벌과 보안 투자 사이 균형 찾아야”",
+      "link": "https://www.dailian.co.kr/news/view/1721392/?sc=Naver",
+      "description": "김 교수는 “이제는 생성형 AI를 활용해 비전공자도 대규모 해킹을 시도할 수 있는 시대”라며 “과징금 중심의 사후 처벌보다 보안 역량 강화와 예방 중심 정책이 더욱 중요해지고 있다”고 설명했다. 개인정보 유출...",
+      "pubDate": "Mon, 30 Nov 2026 15:36:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "미 SAT 시험 주관 기관, 해킹 공격받아 이용자 정보 노출",
-      "link": "https://www.sidae.com/article/2026113007084881456",
-      "description": "칼리즈보드 측은 이번 공격이 중국어 기반 오픈소스 AI 도구인 아르텍스가 활용된 것으로 보인다고 전했다. 아르텍스는 한국 금융권 연쇄 해킹에도 악용된 바 있다. 칼리지보드는 SAT시험과 대학 과목 선이수제 시험...",
-      "pubDate": "Mon, 30 Nov 2026 07:13:00 +0900",
+      "title": "[월가 톡톡] 젠슨 황 복귀에 아내 재단도 '활짝'…하루 23억달러 '껑충'",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447263",
+      "description": "레스의 팀은 지원자가 AI 코딩 도구를 활용해 실제 업무를 수행할 수 있는지 확인하는 면접을 시험하고 있다. AI가 작성한 코드를 검토하게 하거나 AI와 함께 시스템을 구축하도록 하는 방식이다. 다른 면접에서는 좋은...",
+      "pubDate": "Mon, 30 Nov 2026 15:36:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "카카오 김범수, 사법 리스크 완화…AI·신사업 발굴, 인적분할 '속도'",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088759",
-      "description": "또 연내 정부의 대국민 AI 서비스 사업인 '모두의AI'를 정식 출시하고 PC 기반 업무 자동화 도구 '칸바스'도 선보일 예정이다. 카카오톡 이용자를 AI 서비스로 유입시켜 2030년까지 AI 일간 활성 이용자 2000만명 이상을...",
-      "pubDate": "Mon, 30 Nov 2026 07:10:00 +0900",
+      "title": "\"AI 음원이 음방 1위\"⋯'딸깍' 한마디로 설명되나",
+      "link": "https://www.etoday.co.kr/news/view/2654822",
+      "description": "AI는 창작자의 표현 영역을 넓히고 음악 제작에 참여할 수 있는 문턱을 낮추는 도구가 될 수 있는 만큼, 기술 활용과 권리 보호를 함께 고려하는 기준이 요구되는 모습이다. 국내에서도 음저협이 신탁 기준을 논의하고...",
+      "pubDate": "Mon, 30 Nov 2026 15:36:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "'조희대 탄핵 추진' 입장 낼까… 오늘 전국법관대표회의",
-      "link": "https://www.hankookilbo.com/news/article/A2026113006350004483?did=NA",
-      "description": "우선 미리 정해진 안건은 △재판소원 제도 관련 입장 표명 △인공지능(AI)을 이용한 무분별한 서면 제출 등... 위협하는 도구로 사용될 수 있음을 깊이 우려하고, 제도의 본래 취지를 존중하는 책임 있는 태도를 엄중히...",
-      "pubDate": "Mon, 30 Nov 2026 07:09:00 +0900",
+      "title": "한양대 논술서 ‘단추형 카메라’ 적발…화장실 숨겨놓은 폰으로 문제풀...",
+      "link": "https://weekly.khan.co.kr/article/202611301535001",
+      "description": "경찰은 이 학생이 초소형 카메라로 시험 문제를 촬영한 뒤 화장실에 숨겨둔 휴대전화로 생성형 인공지능(AI)을 활용해 문제를 풀었을 가능성을 수사하고 있다. 30일 서울 성동경찰서는 위계에 의한 업무방해 혐의로 20대...",
+      "pubDate": "Mon, 30 Nov 2026 15:35:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "클로드 코드 원격 제어, 실행은 여전히 PC가 맡는다…노트북 켜져 있어...",
-      "link": "https://www.wikitree.co.kr/articles/1178842",
-      "description": "토큰(AI 사용량 단위)이 아까워 폰으로 집 PC의 클로드 코드 세션을 원격 제어해 봤다고 밝혔다. 그는 설정이... 그래서 로컬에 설치한 MCP 서버(외부 도구 연결 규격)와 사용자 정의 스킬, CLI 도구를 폰에서 따로 설정하지...",
-      "pubDate": "Mon, 30 Nov 2026 07:08:00 +0900",
+      "title": "[기고] LA는 어떻게 다시 예술의 미래를 만드는가",
+      "link": "https://www.newspim.com/news/view/20261130001127",
+      "description": "자신을 세계 최초의 AI 예술 미술관으로 소개하는 이곳은 인공지능을 기존 전시의 보조 수단으로 사용하는... *전혜연은 여성인권·미디어아트·도시교류를 통해 예술을 사회변화의 도구로 만드는 행동하는 큐레이터다....",
+      "pubDate": "Mon, 30 Nov 2026 15:35:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "중고거래 플랫폼 3사, 성장동력 확보에 분주…특화 서비스로 승부",
-      "link": "https://www.socialvalue.kr/news/view/1065593150272722",
-      "description": "▲ 국내 중고거래 플랫폼 3사인 당근·중고나라·번개장터가 각사의 강점을 살린 특화 서비스와 신사업을 통해 수익 기반을 확대하고 있다./사진=AI 생성 이미지(ChatGPT) ◇ 동네 일자리부터 이웃 모임까지…생활 속...",
-      "pubDate": "Mon, 30 Nov 2026 07:06:00 +0900",
+      "title": "美 국방 AI 기업이 몰려온다···쉴드·팔란티어·안두릴 '안방' 공략",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498674",
+      "description": "최 지사장은 국내 업체가 쉴드의 소프트웨어 개발 도구를 이용해 자체적으로 작성한 AI 소스코드의 지식재산권은 해당 업체가 갖게 된다고 설명했다. 팔란티어는 LIG D&A와 협력해 해외 방산사업 확대를 추진하고 있다....",
+      "pubDate": "Mon, 30 Nov 2026 15:35:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "추미애 지사 지시로 공직자 AI 교육 개편…행정 실무 활용에 초점",
-      "link": "http://www.econonews.co.kr/news/articleView.html?idxno=447898",
-      "description": "유료 AI 도구와 실습 환경을 제공하는 한편 교육 과정에서 수행한 과제를 실제 행정업무에 적용할 수 있도록 지원할 방침이다. 기존 AI 활용법을 익히는 수준에서 벗어나 공직자가 담당 업무에 필요한 결과물을 직접...",
-      "pubDate": "Mon, 30 Nov 2026 07:06:00 +0900",
+      "title": "고의숙 제주도교육감, 내년 교육계획에 논·서술형 평가 혁신 반영 주문",
+      "link": "https://www.fnnews.com/news/202611301500375804",
+      "description": "당시 고 교육감은 자체 교수·학습 플랫폼인 '제주 바당'의 AI 도구를 활용해 교사들의 평가 업무를 지원하고 있으며 교육부 및 다른 시·도교육청과의 시스템 공동 활용도 모색하겠다고 밝혔다. 이번 주간회의에서도...",
+      "pubDate": "Mon, 30 Nov 2026 15:35:00 +0900",
       "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "[세계의 창] 젠슨 황의 12일… AI 산업이 마주한 민낯",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3453011",
-      "description": "자사 제품이 글로벌 AI 경제의 중심에 자리하는 인프라 기업으로 발전했다. 엔비디아의 영향력은 GPU와 네트워크 장비부터 소프트웨어, 데이터센터 통합 시스템, 개발자 도구에 이르기까지 광범위하다. 최근에는 관련...",
-      "pubDate": "Mon, 30 Nov 2026 07:02:00 +0900",
+      "title": "의정부도시교육재단 청년 프로젝트 발표회…HOW TO AI 대상 수상",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3767555",
+      "description": "HOW TO AI(3조)는 생성형 AI 디자인 시제품과 제작 가이드북을 만들었다. 커리어 부스터(2조)는 의정부 소상공인 4곳을 위한 맞춤 홍보영상을 제작해 전달했고, 모락(1조)은 의정부역 지하도상가에 전시·체험 공간을...",
+      "pubDate": "Mon, 30 Nov 2026 15:34:00 +0900",
       "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "[주목 e-AI] \"AI가 질문을 던지고, 아이가 답을 찾는다\" 교육업계…\"'사...",
+      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425625",
+      "description": "생성형 AI 독서 플랫폼 '북스토리(Booxtory)'는 AI가 낭독과 다국어 번역을 지원하는 몰입형 독서 서비스로 공공도서관 등으로 영역을 넓히고 있다. 대교는 자체 개발한 한국어 독해지수 '크리드(KReaD)'를 기반으로 AI...",
+      "pubDate": "Mon, 30 Nov 2026 15:34:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "대구시, 고신뢰반도체 검증지원센터 개소…팹리스 기업 전 주기 지원체...",
+      "link": "https://www.eroun.net/news/articleView.html?idxno=96961",
+      "description": "이날 개소식에는 최운백 경제부시장과 한동석 경북대학교 연구부총장, 김경호 한국AI반도체팹리스산업협회... 센터는 고성능 에뮬레이터와 16GHz급 오실로스코프, 검증용 VIP, 임베디드 소프트웨어 개발·검증 도구 등을...",
+      "pubDate": "Mon, 30 Nov 2026 15:34:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "[미국 ETF 히든 챔피언] (94) 요동 치는 증시에 '하방 쿠션' BUFR",
+      "link": "https://www.newspim.com/news/view/20261130001122",
+      "description": "생성형 AI 모델의 운용사 자료 분석에 따르면 투자자가 특정 월 상품을 고르지 않아도 12개 시리즈의 서로 다른 시점의 손익 구조가 합쳐진 결과를 얻게 된다. 각 시점의 리스크가 12개로 쪼개져 평균화 되는...",
+      "pubDate": "Mon, 30 Nov 2026 15:33:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "충주시, 새내기 공무원 '디지털 무장'… 실무 적응·행정 효율 제고",
+      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114521",
+      "description": "교육 과정은 공직 실무에 곧바로 적용할 수 있는 △엑셀 문서 편집 및 데이터 활용 △파워포인트 문서 작성 △한글 문서 작성 △생성형 AI 업무 활용 등 4개 과목으로 운영된다. 특히, 방대한 데이터를 요약하거나 보고서...",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "광양시, AI 행정부터 문화관광까지 시민 일상 바꾸는 전환",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722046",
+      "description": "박 시장은 'MY광양' 앱 기능 고도화와 생성형 AI 챗봇 구축 방향을 설명하고, 시민들이 필요한 행정정보를 쉽게 이용할 수 있도록 맞춤형 정보 제공 기능을 강화하겠다고 전했다. 광양시는 제안된 의견을 관계 부서에...",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "드위치, 'ACDC'서 AI 기반 가명처리·합성 데이터 기술 공개",
+      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002150",
+      "description": "비정형 데이터 가명처리 솔루션 'PIANO v2.0'은 생성형 AI를 활용해 영상이나 이미지에 포함된 정보를 수작업 없이 자동 비식별화한다. 'FORTE v1.0'은 정형 데이터의 통계적 특성을 유지한 상태에서 가명처리·결합과...",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "주요 기업들 사회공헌 활동도 AI 활용으로 진화",
+      "link": "https://www.donga.com/news/Economy/article/all/20261130/135115354/1",
+      "description": "KT에서는 퇴직 임직원으로 구성된 시니어 IT서포터즈가 강사로 나서 성남시 1인 가구 어르신에게 생성형 AI 활용법을 가르치고 있다. AI 활용 역량을 실제 일자리로 연결하는 활동도 이어지고 있다. 삼성의...",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "KT, 기업형 AI 모델 ‘믿:음 K 3.0 Pro’ 공개…추론·코딩 성능 강화",
+      "link": "https://www.sportsseoul.com/news/read/1653240?ref=naver",
+      "description": "KT가 고난도 추론과 코딩, 도구 활용 등 기업의 업무 자동화에 필요한 기능을 강화한 인공지능(AI) 모델 ‘믿:음 K 3.0 Pro’를 공개했다. KT는 기존 모델의 한국어 처리와 AI 신뢰성 기술을 계승하면서 복잡한...",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "관측이 쌓일수록 불확실성은 줄어든다",
+      "link": "https://kookbang.dema.mil.kr/newsWeb/20261201/2/ATCE_CTGR_0020010031/view.do",
+      "description": "그래서 인공지능(AI)은 현재의 위치가 아니라 몇 초 뒤의 위치를 내다봐야 한다. 표적과 요격 수단이 만날 그 한 점을 미리 계산해 두는 일이 예측의 목적이다. 이 예측의 바탕에는 오랜 수학적 도구가 있다. 대표적인 것이...",
+      "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "'산사'가 쏜 메타버스 열풍? '부활'은 물음표인 까닭",
+      "link": "https://ditoday.com/%ec%82%b0%ec%82%ac%ea%b0%80-%ec%8f%9c-%eb%a9%94%ed%83%80%eb%b2%84%ec%8a%a4-%ec%97%b4%ed%92%8d-%eb%b6%80%ed%99%9c%ec%9d%80-%eb%ac%bc%ec%9d%8c%ed%91%9c%ec%9d%b8-%ea%b9%8c%eb%8b%ad/",
+      "description": "AI 에이전트 UX의 한계와 전망 넓어지는 UX 디자인의 대상 함께 읽어보면 좋은 콘텐츠 By 김동욱 2026.08.07 5분 AI 사용 표기했다고 끝이 아니다… 시프트업이 직면한 ‘AI 슬롭’ 논란 스텔라 블레이드가 보여준 생성형 AI...",
+      "pubDate": "Mon, 30 Nov 2026 15:30:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "농협은행, 은행권 최초 기업뱅킹 'AI 에이전트' 도입",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430444",
+      "description": "ⓒ농협은행  NH농협은행이 은행권 최초로 기업뱅킹 플랫폼에 생성형 인공지능(AI) 기반의 'AI 에이전트(AI Agent)' 서비스를 도입했다고 밝혔다. 30일 NH농협은행에 따르면 이번에 적용된 AI 에이전트는 기업금융 분야에 맞춰...",
+      "pubDate": "Mon, 30 Nov 2026 15:30:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "[AWS 리인벤트 2026] 자체 AI 칩ㆍ에이전트로 \"클라우드 수성전\"",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=758903",
+      "description": "AI 코딩 도구 '키로'의 팀 단위 협업 기능과 여러 에이전트가 함께 일하는 멀티에이전트 기술도 관심을 끈다. 이런 가운데 보안은 별도 의제로 다뤄진다. 에이전트가 스스로 판단하고 업무를 처리하는 과정에서...",
+      "pubDate": "Mon, 30 Nov 2026 15:30:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "김재중도 한마디 했다…'인기가요 1위' 차지한 노래 정체 [테크로그]",
+      "link": "https://www.hankyung.com/article/202611309165g",
+      "description": "같은 달 열린 인디 게임 어워드(IGA)에서도 올해의 게임상과 데뷔 게임상을 받았지만 개발 과정에서 생성형 AI를 활용한 사실이 확인되면서 두 상 모두 박탈당했다. AI로 제작한 일부 임시 이미지가 출시 이후 삭제됐지만...",
+      "pubDate": "Mon, 30 Nov 2026 15:28:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "AI 안경 커닝 번지자… 공인중개사·감정평가사 ‘응시 제한 10년’ 추진",
+      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/11/30/QQPMIHMPCZBR5DDOTUFIDTNPKM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "description": "나머지 1명은 일반 감독관이 시험 도중 생성형 AI를 쓰는 것을 적발했다. 응시자가 많아 감독이 어렵다는 점도 공인중개사 시험의 약점으로 꼽힌다. 한 해 한 번 치러지는 이 시험의 지난해 1차 응시자는 8만387명이다. 11년...",
+      "pubDate": "Mon, 30 Nov 2026 15:28:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "KT, GPU 1장으로 돌리는 1200억 매개변수 AI 모델 공개",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2025155",
+      "description": "믿:음 K 3.0 Pro는 기존 모델의 한국어 처리와 AI 신뢰성 기술을 계승하면서 고난도 추론, 코딩, 외부 도구 활용 능력을 강화했다. 여러 시스템과 데이터를 연결해 복잡한 업무 절차를 자동으로 처리하는 데 초점을...",
+      "pubDate": "Mon, 30 Nov 2026 15:28:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "GS E&C CEO Huh Yoon-hong: A New Blueprint for a 58-Year-Old Builder",
+      "link": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403020",
+      "description": "The aim is to move beyond using generative AI tools such as ChatGPT for simple questions and answers, equipping employees to learn coding and even build their own work-related software. His...",
+      "pubDate": "Mon, 30 Nov 2026 14:30:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "데이트 상대 몰래 녹음해 클로드에 넘겼다…美 20대 남성의 기막힌 연애...",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719184",
+      "description": "AI 전사 앱 그래놀라(Granola)를 이용해 대화 내용을 기록한 뒤, 이를 앤트로픽(Anthropic)의 AI 챗봇 클로드(Claude)에 업로드하고 \"데이트 후 분석 보고서\"를 요청했다. 클로드는 대화 내용을 바탕으로 구체적인 조언을...",
+      "pubDate": "Mon, 30 Nov 2026 13:46:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "Damodaran: “Kospi is a chip index” — Korean investors should steer aw...",
+      "link": "https://www.chosun.com/english/market-money-en/2026/11/30/DMOFFGX4RNEVHGYWPVGBYTJNOA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "description": "He also told investors to “steer away from” Anthropic, the maker of Claude, and OpenAI, the maker of ChatGPT, both of which are pursuing stock market listings. His point was not that AI...",
+      "pubDate": "Mon, 30 Nov 2026 13:44:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "[산업보고서] 한국 AI 데이터센터 2030년 최대 4.2배…전력 병목 수혜기...",
+      "link": "https://theviewers.co.kr/View.aspx?No=4335819",
+      "description": "국내 기업용 ChatGPT 이용자는 1년 만에 약 28배로 늘었고, Codex의 국내 주간 이용자도 2026년 2월 이후 약 800% 증가했다. 응답 속도가 중요하고 금융·공공·의료 데이터의 국내 보관 수요가 있는 만큼 해외 사업자도...",
+      "pubDate": "Mon, 30 Nov 2026 13:34:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[뉴노멀시대의 물류 ⑥] 국제물류기업은 무엇으로 살아남는가",
+      "link": "http://www.dailylog.co.kr/news/articleView.html?idxno=26932",
+      "description": "단순히 ChatGPT를 직원에게 사용하게 하는 것이 아니라 견적·영업·운영·통관·정산·고객서비스 중 어디부터 AI로 바꿀 것인지 정해야 한다. 둘째, 데이터부터 정비해야 한다. 회사 곳곳에 흩어진 운임, 고객, 물동량...",
+      "pubDate": "Mon, 30 Nov 2026 13:34:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[서학개미 레이더] 앤트로픽(ANT), 첫 거래가에 1,000달러 넣었다면 726달...",
+      "link": "http://coinreaders.com/274474",
+      "description": "기업과 개인이 챗봇과 코딩용으로 쓰는 앤트로픽의 AI 도구 '클로드(Claude)'에 큰돈을 쓰고 있기 때문이다.수익성은 아직 불투명하다. 오픈AI와 오픈소스 모델을 포함한 경쟁사들이 점유율을 늘리려고 나서면서...",
+      "pubDate": "Mon, 30 Nov 2026 13:28:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[AI프리뷰] 29일 WKBL 아산 우리은행-신한은행전…강이슬 외곽포 감각 회...",
+      "link": "https://www.newspim.com/news/view/20261130000800",
+      "description": "수비 전략, 양 팀 가드진의 경기 운영 능력이 이번 맞대결의 승부를 가를 전망이다. *위 내용은 생성형 AI로 예측한 경기 분석입니다. [명령어: 2026년 11월 30일 아산 우리은행-인천 신한은행 경기를 분석해줘 = ChatGPT]",
+      "pubDate": "Mon, 30 Nov 2026 13:01:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "입법조사처, 의료취약지 지정체계 '재설계ㆍ재정지원' 연계 제언",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259606",
+      "description": "(생성형 AI(ChatGPT)로 제작한 사진) 이에 보고서는 공공보건의료법을 중심으로 공통 평가기준과 지정 결과의 관리ㆍ활용체계를 정비하고, 지역별 취약 정도와 원인을 평가한 결과를 관련 법령에 따른 취약지역 지정 및...",
+      "pubDate": "Mon, 30 Nov 2026 12:50:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "美 한국차 과잉생산 통계는 잘못",
+      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366782",
+      "description": "중소기업신문 /AI생성편집이미지=ChatGPT 미국 무역대표부(USTR)는 한국 자동차산업을 구조적 과잉생산 업종으로 지목하면서 국내 판매가 1.1% 줄고 생산이 2.9% 늘었다는 수치를 근거로 들었다. 이 수치는 산업통상부...",
+      "pubDate": "Mon, 30 Nov 2026 11:08:00 +0900",
+      "relativeTime": "4시간 전",
+      "hot": false
+    },
+    {
+      "title": "[트렌드 리포트] 지금 눈여겨봐야 할 8가지 키워드 ①",
+      "link": "http://woman.chosun.com/news/articleView.html?idxno=126923",
+      "description": "모바일인덱스에 따르면 2026년 10월 국내 ChatGPT 모바일 앱의 월간 활성 이용자 수는 약 1876만 명으로, 전년 동월보다 43.8% 증가했다. 월간 총 이용 시간은 약 5098만 시간으로 113.9% 늘었다. 단순히 호기심에 AI를 한두 번...",
+      "pubDate": "Mon, 30 Nov 2026 10:44:00 +0900",
+      "relativeTime": "4시간 전",
+      "hot": false
+    },
+    {
+      "title": "현재 AI 분야에서 돌고 있는 루머... 전세계에 충격 안길 발표 임박?",
+      "link": "https://www.wikitree.co.kr/articles/1178954",
+      "description": "' He then added: 'The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.' Indeed, they shall not. What this implies to me is that Claude has found an advance in lattice or related cryptanalysis...",
+      "pubDate": "Mon, 30 Nov 2026 10:36:00 +0900",
+      "relativeTime": "5시간 전",
+      "hot": false
+    },
+    {
+      "title": "[시사오디세이] 시험으로 걸어 들어온 AI, 수능은 무엇을 물을 것인가",
+      "link": "https://www.joongdo.co.kr/web/view.php?key=20261130010010175",
+      "description": "ChatGPT 등장 후에는 현행 교육과 평가로는 AI 시대에 대비할 수 없다는 경고가 끊이지 않았다. 평가학의 관점에서 보면 문제는 부정행위보다 깊다. 좋은 시험은 길러야 할 능력을 제대로 평가하고 수업에 바람직한 영향을...",
+      "pubDate": "Mon, 30 Nov 2026 10:06:00 +0900",
+      "relativeTime": "5시간 전",
       "hot": false
     },
     {
       "title": "[Who Is ?] 이윤재 숭실대학교 총장",
       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453189",
-      "description": "제공되는 서비스에는 ChatGPT-5, Claude 4, Grok 4, Gemini 2.5, Llama 4, Sonar Pro, Gemma 3 등 다수의 모델이 포함되며, 사용자는 목적과 맥락에 맞춰 모델을 선택·조합해 고도화된 문제 해결과 창의적 산출물을 도출할 수 있다....",
+      "description": "이를 통해 숭실대 구성원은 수업, 연구, 창의적 프로젝트, 창업 활동, 행정 업무 등 전 분야에서 유료 버전의 생성형 AI를 자유롭게 활용할 수 있게 됐다. 제공되는 서비스에는 ChatGPT-5, Claude 4, Grok 4, Gemini 2.5, Llama 4, Sonar...",
       "pubDate": "Mon, 30 Nov 2026 07:00:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "[초점] 공공 인프라 71% 겨눈 '자바포셸'…버전 의존성에 패치 딜레마",
-      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243291",
-      "description": "AI로 생성한 이미지  '메모리 안전 언어'로 꼽히던 자바(Java)의 실행 엔진에서 고위험 취약점 '자바포셸... 자바는 1995년 처음 만들어져 여러 분야에 활용됐고 오랜 세월만큼 개발 편의를 위한 도구나 프레임워크가...",
-      "pubDate": "Mon, 30 Nov 2026 07:00:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "AI 해킹에 뚫린 美 SAT 운영기관···스마트 안경까지 '보안 비상'",
-      "link": "https://www.smartbizn.com/news/articleView.html?idxno=160939",
-      "description": "미국 대학입학시험(SAT) 운영기관이 AI 도구를 활용한 것으로 추정되는 해킹 공격을 받은 가운데 기업과 공공기관에서는 스마트 안경을 통한 개인정보 및 기밀 유출을 막기 위해 규제에 나섰다. 29일(현지 시각)...",
-      "pubDate": "Mon, 30 Nov 2026 06:58:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "돈 대신 AI 기술로 사회문제 푼다…경제계, AI 사회공헌 '리드(LEAD)'",
-      "link": "https://www.etnews.com/20261130000009",
-      "description": "KT는 'IT서포터즈'를 통해 퇴직 임직원 출신 시니어 강사가 성남시 1인 가구 어르신에게 생성형 AI 활용법을 가르친다. 현대모비스는 '인공지능 자율주행 자동차 탐구' 과정을 고교 정규 수업에 접목했고, 삼성전자...",
-      "pubDate": "Mon, 30 Nov 2026 06:57:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "美 대학입학시험 시행 기관도 털렸다…일부 개인정보 노출",
-      "link": "https://news.tvchosun.com/site/data/html_dir/2026/11/30/2026113090009.html",
-      "description": "이번 해킹 공격에는 중국어 기반 오픈소스 인공지능 도구인 아르텍스(ARTEX)가 사용된 것으로 보인다고 리치 대변인은 밝혔다. 한국의 금융권 연쇄 해킹에도 악용된 정황이 있는 아르텍스는 중국 AI 모델 '딥시크'와 결합해...",
-      "pubDate": "Mon, 30 Nov 2026 06:57:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "AI 에이전트 시대 본격화…한미반도체·이수페타시스에 쏠리는 시선",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509361",
-      "description": "AWS는 생성형 AI 개발 플랫폼인 아마존 베드록과 AI 기반 소프트웨어 개발 도구 키로를 중심으로 새로운 기능과 서비스를 공개할 것으로 예상된다. 기업들이 자체 업무에 맞는 AI 에이전트를 구축하고 이를 기존 시스템에...",
-      "pubDate": "Mon, 30 Nov 2026 06:42:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "지중해 기행, 작은 일터로 가는 길",
-      "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=237988",
-      "description": "▲ 생성형 AI 제작 빛과 색채와 향기, 햇볕에 달궈진 작은 바위들 사이로 부드럽게 찰랑이는 바다. 엘리자베스 폰 아르님의 소설 <4월의 유혹>에서 윌킨스 부인이 떠올린 지중해의 풍경이다. 단조로운 나날을 보내던 그녀는...",
-      "pubDate": "Mon, 30 Nov 2026 06:34:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "[김동명 한국노총 위원장] \"정부·여당 노동 존중 없어, 사회적 대화 중...",
-      "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=237978",
-      "description": "인공지능(AI) 도입도 마찬가지다. 성장과 전환에 노동자가 어떻게 참여해 수용력을 높일 것이냐, 그런 부분에... 대화를 도구로 활용만 한다는 인상이 강하다. 굳이 경제사회노동위원회라는 형식이 아니더라도, 공공기관...",
-      "pubDate": "Mon, 30 Nov 2026 06:34:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "인문학 ‘AI 만능주의’에 묵직한 돌직구를 던지다",
-      "link": "https://www.fntimes.com/html/view.php?ud=2026112508542874349bdb80fab5_18",
-      "description": "생성형 AI 초기에는 ‘창의성’이 인간의 영역이라던 게 AI의 언어 능력이 고도화하자 ‘공감 능력’이 인간의 무기라는 쪽으로 바뀌었다. 하지만 저자는 “인간을 ‘기계가 아직 못하는 일’의 목록으로 정의하는 순간...",
-      "pubDate": "Mon, 30 Nov 2026 06:30:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "‘시험 재난’ 사회가 맞은 2026년의 특이점",
-      "link": "https://www.sisain.co.kr/news/articleView.html?idxno=58865",
-      "description": "경찰 수사 내용에 따르면 한씨는 초소형 카메라를 붙인 수정테이프, 복대 안에 숨긴 아이폰, 개조한 시험용 계산기, 별도의 초소형 모니터를 동원해 자신의 집 노트북 생성형 AI에 문제를 보내고 답을 전송받았다. 세무사...",
-      "pubDate": "Mon, 30 Nov 2026 06:29:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "[2026 스마트건설의 날] (2) “엔진 갖췄다…이제는 현장 ‘견인력’ 만...",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290309491940048",
-      "description": "진 본부장은 “시공 단계 AI는 생성형 AI 지식 검색(47.1%)과 안전위험 감지(46.9%)가 양대 축이며, 안전위험 감지는 18개사 모두 활용했다”며 “하지만 시공 자동화ㆍ로봇 제어 유형은 모두 10% 미만으로, AI가 현장...",
-      "pubDate": "Mon, 30 Nov 2026 06:22:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "‘5G 장비업체’ 유캐스트 코스닥 상장…9곳 수요예측 시험대 [이번주 ...",
-      "link": "https://www.sedaily.com/article/20120284?ref=naver",
-      "description": "아이웨어 기획·브랜딩 기업 태석광학과 생성형 AI 플랫폼 기업 제논은 각각 1만 7500~2만 200원, 9700~1만 2200원으로 밸류에이션을 마쳤다 . 일반 투자자 대상 청약 절차에 돌입하는 기업은 사이버 보안 전문 기업...",
-      "pubDate": "Mon, 30 Nov 2026 06:21:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "“진짜 1위는 무대 위 가수”…김재중, ‘AI 가수’ 머무르 1위에 소신 ...",
-      "link": "https://www.sportsseoul.com/news/read/1653042?ref=naver",
-      "description": "이날 생성형 AI로 보컬을 구현한 음악 프로젝트 머무르는 ‘꿈꾸던 어른이 되었나요?’라는 곡으로 SBS ‘인기가요’에서 1위를 차지해 화제를 모았다. 인기 아이돌 그룹 투모로우바이투게더의 ‘Angel Bite’와 아일릿의...",
-      "pubDate": "Mon, 30 Nov 2026 06:18:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "연내 출시한다던 카드사 '사잇돌대출' 감감무소식...내년 미뤄질 듯",
-      "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=769285",
-      "description": "생성형 AI로 제작한 이미지 30일 본지 취재에 따르면 국내 카드사 중에서 연내 사잇돌 대출 출시를 목표로 계획 중인 곳은 한 곳에 불과했다. 나머지 카드사들은 내년 목표로 내부 검토 중이라는 입장이다. 대형 카드사...",
-      "pubDate": "Mon, 30 Nov 2026 06:16:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "자본금 90% 줄이는데 건전성은 개선…롯데손보 감자의 역설 [공시 한 끗...",
-      "link": "https://www.segye.com/newsView/20261129508952?OutUrl=naver",
-      "description": "Open AI의 대화형 인공지능 ChatGPT 생성 이미지. ◆자본금 90% 줄여도 주식 수·기준가격 그대로 롯데손보는... Open AI의 대화형 인공지능 ChatGPT 생성 이미지. ◆같은 감자 방식, 마지막 쓰임새에서 ‘한 끗’ 차이...",
-      "pubDate": "Mon, 30 Nov 2026 06:06:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "이뮨온시아 IMC-001 상용화 채비, 공정개발에 123억 집행",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259595",
-      "description": "(생성형 AI(ChatGPT)로 제작한 사진) 이뮨온시아는 지난해 코스닥 상장 당시 연구개발을 목적으로 314억 1900만원을 확보한 데 이어 올해에는 재발ㆍ불응성 NK/T세포 림프종 대상 임상 2상을 마친 IMC-001의 국내 상용화를...",
-      "pubDate": "Mon, 30 Nov 2026 06:02:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "Saudi Warplanes and Cardamom Tea",
-      "link": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html?partner=naver",
-      "description": "I don’t write like ChatGPT. ChatGPT writes like me — and like other Kenyans who helped train it, argues Marcus Olang’. DATING HACK OF THE DAY A.I. love-life advice To find a life partner...",
-      "pubDate": "Mon, 30 Nov 2026 05:48:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "[미네르바의 눈] 미국 민주당의 상·하 양원 장악, 국내 태양광/ESS 산업...",
-      "link": "https://www.news2day.co.kr/article/20261128500034",
-      "description": "[출처=ChatGPT를 활용해 필자 작성] ■ 한화큐셀, 카터스빌 풀가동으로 실적 냈고.. OCI, 비중국 소재 수혜... [출처=ChatGPT를 활용해 필자 작성] 그럼에도 주식시장의 눈높이는 냉정했다. 중간선거일인 11월 3일 종가와...",
-      "pubDate": "Mon, 30 Nov 2026 00:32:00 +0900",
-      "relativeTime": "6시간 전",
+      "relativeTime": "8시간 전",
       "hot": false
     },
     {
@@ -382,111 +462,7 @@
       "link": "https://www.wikitree.co.kr/articles/1178819",
       "description": "클로드(Claude)나 GPT 같은 외부 AI 모델과 나눈 대화도 같은 세션에서 다시 딥시크로 돌아오면 이후 업로드에 포함될 수 있었다.ScarletKc는 테스트에서 범주의 전송 정보 중에는 서드파티 API 키나 API 엔드포인트 주소가...",
       "pubDate": "Mon, 30 Nov 2026 00:02:00 +0900",
-      "relativeTime": "7시간 전",
-      "hot": false
-    },
-    {
-      "title": "가짜 클로드 코드 스킬이 윈도우 비밀번호 노린다…보안검사 3곳은 모두...",
-      "link": "https://www.wikitree.co.kr/articles/1178803",
-      "description": "먼저 ~/.claude/skills나 ~/.claude/plugins 폴더를 열어 보자. gup.xml, libcurl.dll 옆에 .exe 파일이 있으면 경고 신호다. MLQ.ai는 저장소 안에서 같은 구성이 발견되는 경우도 징후로 소개했다.두 번째는 C:\\ProgramData...",
-      "pubDate": "Sun, 29 Nov 2026 21:10:00 +0900",
-      "relativeTime": "10시간 전",
-      "hot": false
-    },
-    {
-      "title": "비트코인 vs 이더리움, 12월 최후의 승자는?",
-      "link": "http://coinreaders.com/274352",
-      "description": "11월 암호화폐 시장을 강타한 폭락장 이후 12월 반등 주도주를 놓고 챗GPT(ChatGPT)는 이더리움(ETH)을, 제미나이(Gemini)와 퍼플렉시티(Perplexity)는 비트코인(BTC)을 선택하며 인공지능(AI) 챗봇 3종의 전망이 엇갈렸다....",
-      "pubDate": "Sun, 29 Nov 2026 21:00:00 +0900",
-      "relativeTime": "10시간 전",
-      "hot": false
-    },
-    {
-      "title": "Alanis Morissette hizo un álbum de Navidad para el resto de nosotros",
-      "link": "https://www.nytimes.com/es/2026/11/29/espanol/cultura/alanis-morissette-disco-navidad.html?partner=naver",
-      "description": "usé ChatGPT, y le dije: “Dame 25 cosas para decirle a un émpata de 15 años que la está... Así que vuelvo a ChatGPT y digo: “las mismas 25, pero a través de la lente de un niño de 6...",
-      "pubDate": "Sun, 29 Nov 2026 19:02:00 +0900",
-      "relativeTime": "12시간 전",
-      "hot": false
-    },
-    {
-      "title": "알파벳도 엔비디아도 아니다…서학개미 1위 차지한 주식 '이곳'",
-      "link": "https://www.wikitree.co.kr/articles/1178773",
-      "description": "순매수 2위에는 생성형 AI 모델 클로드(Claude) 개발사인 앤트로픽이 올랐다. 앤트로픽의 일주일간 순매수 결제금액은 2억 7964만 9927달러로 집계됐다. 매수 결제금액은 3억 3286만 3285달러, 매도 결제금액은 5321만...",
-      "pubDate": "Sun, 29 Nov 2026 18:36:00 +0900",
-      "relativeTime": "12시간 전",
-      "hot": false
-    },
-    {
-      "title": "수능 끝난 진해세화여고 고3, AI 윤리 배우고 쇼츠 만든다",
-      "link": "http://www.gndomin.com/news/articleView.html?idxno=498673",
-      "description": "ChatGPT(챗지피티)로 이야기 구성과 영상 프롬프트를 쓰고, YouTube Create(유튜브 크리에이트) 앱으로 영상을 만들어 편집한 뒤 카카오톡으로 나누는 순서다. 쉬는 시간이 끝나면 학생들 차례다. 5~6명씩 모둠을 짜서...",
-      "pubDate": "Sun, 29 Nov 2026 17:52:00 +0900",
-      "relativeTime": "13시간 전",
-      "hot": false
-    },
-    {
-      "title": "봉화군, 임대형 스마트팜 입주 청년농, 생성형 AI로 데이터 기반 영농 역...",
-      "link": "https://www.eroun.net/news/articleView.html?idxno=96821",
-      "description": "교육생들은 챗GPT(ChatGPT)와 제미나이(Gemini) 등 대표 생성형 AI 플랫폼의 작동 원리를 익힌 뒤, 자신의 작목과 온실 여건에 최적화된 '영농 맞춤형 페르소나'와 정교한 프롬프트(명령어) 구조를 직접 설계해 보는 시간을...",
-      "pubDate": "Sun, 29 Nov 2026 16:12:00 +0900",
       "relativeTime": "15시간 전",
-      "hot": false
-    },
-    {
-      "title": "\"네스프레소, 캡슐커피 원두 줄였다\" 꼼수 논란…직접 확인해보니",
-      "link": "https://www.edaily.co.kr/News/Read?newsId=01830246645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "description": "(그래픽=ChatGPT 생성) 국내에서도 해외에서 원두 중량이 축소된 제품과 동일한 중량의 캡슐이 판매되고 있다. 이데일리가 네스프레소 코리아 공식 홈페이지에 공개된 상품정보를 살펴본 결과 올해 출시된 버츄오...",
-      "pubDate": "Sun, 29 Nov 2026 16:10:00 +0900",
-      "relativeTime": "15시간 전",
-      "hot": false
-    },
-    {
-      "title": "봉화군, 청년농업인 대상 생성형 AI 활용 교육",
-      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=566719",
-      "description": "교육은 ChatGPT·Gemini 등 생성형 AI의 기본 원리와 영농 맞춤형 프롬프트 설계, 스마트영농 데이터 분석, 영농일지 작성 등 현장에서 활용할 수 있는 내용으로 구성됐다. 봉화군은 이번 교육이 청년농업인의 데이터 관리와...",
-      "pubDate": "Sun, 29 Nov 2026 16:04:00 +0900",
-      "relativeTime": "15시간 전",
-      "hot": false
-    },
-    {
-      "title": "[분석] 초지능으로 미국 지키겠다는 트럼프···백악관 참모 클로드 사...",
-      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261730",
-      "description": "더구나 앤트로픽은 지난 3월 31일 클로드 코드(Claude Code)의 소스코드 51만2000줄을 외부에 노출한 전력이 있다. 유출된 소스코드에는 AI가 생성한 명령을 실제 컴퓨터에서 실행하는 구조와 도구별 실행 승인, 메모리...",
-      "pubDate": "Sun, 29 Nov 2026 14:42:00 +0900",
-      "relativeTime": "16시간 전",
-      "hot": false
-    },
-    {
-      "title": "금산군, 공무원 대상 업무 자동화 프로그램(바이브코딩) 교육",
-      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196051",
-      "description": "이 교육은 직원들이 생성형 인공지능(AI)을 활용해 반복적인 업무 부담을 줄이고 업무에 필요한 프로그램을... 교육은 생성형 인공지능 도구인 클로드(Claude)를 활용한 실습 중심으로 진행됐다. 실습 내용은 엑셀 데이터...",
-      "pubDate": "Sun, 29 Nov 2026 11:52:00 +0900",
-      "relativeTime": "19시간 전",
-      "hot": false
-    },
-    {
-      "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시",
-      "link": "https://www.ekn.kr/web/view.php?key=20261129020056192",
-      "description": "올해 도입-시범 운영한 생성형 AI 통합 플랫폼(ChatGPT, Gemini, Claude, Mistral, Grok, Solar 등 다수 모델 지원)을 내년에도 전면 운영하고 전 직원 대상 AI 크레딧을 구매-배부할 계획이다. 전 직원 대상 AI 역량 강화 교육도...",
-      "pubDate": "Sun, 29 Nov 2026 10:48:00 +0900",
-      "relativeTime": "20시간 전",
-      "hot": false
-    },
-    {
-      "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217905",
-      "description": "급기야 '두 낫 사보타지(DoNotSabotage)'라는 스킬을 만들어 연구 작업을 오픈AI의 'GPT-6 아스트라'나 구글의 '제미나이 4 네온'에 맡기도록 했다. If you use Claude models for research, they'll try to sabotage the work at every...",
-      "pubDate": "Sun, 29 Nov 2026 09:54:00 +0900",
-      "relativeTime": "21시간 전",
-      "hot": false
-    },
-    {
-      "title": "강원대, GTEP 청년무역대상 최우수상 2팀·장려상 1팀 수상",
-      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316761",
-      "description": "또 생성형 AI 기반 개발 도구인 클로드 코드(Claude Code)를 활용해 광고와 판매 데이터를 분석하는 통합 대시보드를 직접 개발했으며, 온·오프라인 판매를 통해 약 750만원의 매출을 기록했다. 수출마케팅 부문...",
-      "pubDate": "Sun, 29 Nov 2026 09:40:00 +0900",
-      "relativeTime": "21시간 전",
       "hot": false
     }
   ]
