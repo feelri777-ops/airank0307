@@ -1,12 +1,28 @@
 {
-  "lastUpdated": "2026-12-29T09:10:56.999Z",
+  "lastUpdated": "2026-12-29T17:45:02.562Z",
   "items": [
+    {
+      "title": "독자 로켓 쏘고 무인기엔 AI…한화, 미래戰 선점 가속",
+      "link": "https://www.sedaily.com/article/20132321?ref=naver",
+      "description": "한화(000880)가 독자 우주발사체와 자율전투 인공지능(AI)을 앞세워 미래전 기술 개발에 속도를 낸다. 개별 무기의 성능 경쟁을 넘어 무인체계를 고도화하고 병력·위성과 하나로 연결해 차세대 방산 시장을...",
+      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
+      "relativeTime": "8시간 전",
+      "hot": true
+    },
+    {
+      "title": "靑 \"독자개발 보안특화 AI모델 내년 1월 조기 투입\"",
+      "link": "https://www.nocutnews.co.kr/news/6628636?utm_source=naver&utm_medium=article&utm_campaign=20261229171217",
+      "description": "개발 인공지능(AI) 모델을 내달 중 조기 투입하기로 했다. 청와대 송기호 국가안보실 3차장은 29일 브리핑을 통해 \"독자 개발 보안 특화 AI모델을 내년 1월 조기 투입해 공격 패턴에 실시간 대응할 수 있는 AI 기반...",
+      "pubDate": "Tue, 29 Dec 2026 17:13:00 +0900",
+      "relativeTime": "9시간 전",
+      "hot": true
+    },
     {
       "title": "국정원 \"내년 '자율해킹 AI' 확산…생활가전까지 위협\"",
       "link": "https://www.yna.co.kr/view/AKR20261229096200017?input=1195m",
       "description": "대규모 서비스 장애·연쇄 피해 우려…\"대응 역량 고도화할 것\" 내년에는 사람 개입 없이 스스로 해킹하는 인공지능(AI)이 확산하면서 생활가전까지 사이버 공격 표적이 될 수 있다는 전망이 나왔다. AI 자체가 해킹...",
       "pubDate": "Tue, 29 Dec 2026 13:58:00 +0900",
-      "relativeTime": "4시간 전",
+      "relativeTime": "12시간 전",
       "hot": true
     },
     {
@@ -14,15 +30,7 @@
       "link": "https://www.hankyung.com/article/202612298323i",
       "description": "한씨의 인공지능(AI) 부정행위를 도운 정황을 포착하면서다. 29일 경찰에 따르면 서울경찰청 광역수사단 공공범죄수사대는 이날 한씨의 여자친구인 40대 여성 A씨의 서울 중랑구 자택에 수사관을 보내 압수수색 영장을...",
       "pubDate": "Tue, 29 Dec 2026 13:56:00 +0900",
-      "relativeTime": "4시간 전",
-      "hot": true
-    },
-    {
-      "title": "[단독] 'AI 커닝' 관세사 막는다…실무수습 시험 대면 전환·난도 상향",
-      "link": "https://www.news1.kr/society/incident-accident/6401577",
-      "description": "권준언 윤지오 기자 = 올해 관세사 시험 수석 합격자의 인공지능(AI) 활용 부정행위 의혹이 불거진 가운데 한국관세사회가 합격자의 실무수습 평가를 강화한다. 온라인으로 치러 온 기본교육 평가시험을 대면으로...",
-      "pubDate": "Tue, 29 Dec 2026 13:14:00 +0900",
-      "relativeTime": "4시간 전",
+      "relativeTime": "12시간 전",
       "hot": true
     },
     {
@@ -30,311 +38,463 @@
       "link": "https://www.newsis.com/view/NISX20261229_0003927135",
       "description": "인공지능(AI) 모델 학습부터 최신 정보 검색, 이용자를 대신한 업무 수행까지 AI에 필요한 데이터를 어떻게 구축하고 관리해야 하는지에 대한 실무 지침이 마련됐다. 과학기술정보통신부와 한국지능정보사회진흥원(NIA)...",
       "pubDate": "Tue, 29 Dec 2026 12:00:00 +0900",
+      "relativeTime": "14시간 전",
+      "hot": true
+    },
+    {
+      "title": "김포시, 한국산업기술시험원과 손잡고 지역기업 AI 전환 지원",
+      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2433800",
+      "description": "김포시는 29일 한국산업기술시험원과 지역 제조업체 등의 인공지능(AI) 도입과 기술 개발을 지원하는 업무협약을 맺었다고 밝혔다. 두 기관은 중앙부처 AI 공모사업을 함께 발굴하고 전문인력 양성과 기업·기관 유치에...",
+      "pubDate": "Wed, 30 Dec 2026 02:34:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "전파 교란 안 통하는 드론 직접 잡는다…'하드킬' 전력화 논의",
+      "link": "https://www.electimes.com/news/articleView.html?idxno=376779",
+      "description": "수도 서울 방어를 비롯한 도심 환경의 운용 과제와 작전 판단을 돕는 국방 인공지능(AI) 에이전트의 확산 방향도 다뤄졌다. 이어진 패널토의에서는 위협의 변화 속도에 맞춘 신속시범 중심의 소요·획득 방식과...",
+      "pubDate": "Wed, 30 Dec 2026 02:32:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "전남광주시교육청, 2027학년도 중등교사 1차 합격자 841명 발표",
+      "link": "http://www.breaknews.com/1265273",
+      "description": "교육청은 제2차 시험의 공정성과 안정성을 높이기 위해 인공지능(AI) 활용 부정행위 차단과 전자·통신기기 관리·감독을 강화한다. 응시자가 스마트안경...",
+      "pubDate": "Wed, 30 Dec 2026 02:26:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "전남광주시, ‘적극·혁신행정’ 20건 선정…광천터미널·어르신 교통카...",
+      "link": "http://www.breaknews.com/1265274",
+      "description": "장려상은 ‘수질정보·물놀이시설 관리’(생성형 AI 활용으로 분석·보고 시간 약 85% 단축), ‘유럽연합(EU) 포장규제 대응지원센터’, ‘24시간 수돗물 민원...",
+      "pubDate": "Wed, 30 Dec 2026 02:26:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "정몽규 HDC 회장, 연말 항만 물류 사업장 현장 점검",
+      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83122",
+      "description": "한편 HDC그룹은 창립 50주년을 맞아 LIFE(생활)·AI(인공지능)·ENERGY(에너지)를 중심으로 사업 포트폴리오를 재편하고 있다. 주거와 도시개발을 비롯해 항만 물류, 도시 인프라, 스포츠 등 다양한 사업 분야에서 축적한 운영...",
+      "pubDate": "Wed, 30 Dec 2026 02:20:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "'산불 예방·진압' 소방 고유업무 전환, 울산소방 대응체계 강화한다",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076460",
+      "description": "이와 함께 인공지능(AI) 드론을 활용한 구조대상자 자동 탐지와 최적 수색 경로 확보 등 실종자 수색체계를 고도화하고, 사전에 등록된 환자의 병력 등을 토대로 맞춤형 응급처치를 제공하는 119안심콜 서비스 가입...",
+      "pubDate": "Wed, 30 Dec 2026 02:18:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "민주당은 조희대 탄핵 정국 이후 무엇을 남길까",
+      "link": "https://www.newsverse.kr/news/articleView.html?idxno=12421",
+      "description": "지금은 최첨단 인공지능(AI) 기술이 인류의 멸망을 가져올지도 모른다는 불안감과 공포감이 전 세계적으로 확산하는 시대이다. 그럼에도 민주당에서는 굵은 매직으로 대자보 쓰던 옛날옛적에 평생을 변치 않을 인생관과...",
+      "pubDate": "Wed, 30 Dec 2026 02:06:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "올해 서울 중장년취업사관학교 1084명 취ㆍ창업",
+      "link": "https://www.wflower.info/news/article.html?no=12638",
+      "description": "29일 서울시에 따르면, 이 사업은 올해 인공지능(AI)ㆍ디지털 마케팅, 법률사무ㆍ세무회계, 전기ㆍ소방안전, 교육ㆍ돌봄 등 156개 과정이 꾸려졌다. 이 중에서 전기ㆍ공조냉동ㆍ소방안전 등 현장 실무와 자격증 취득...",
+      "pubDate": "Wed, 30 Dec 2026 02:06:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "[초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출...",
+      "link": "https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1",
+      "description": "인공지능(AI) 데이터센터 건설에 필요한 반도체와 컴퓨터 등 자본재 수입이 급증했지만 미국산 산업용 원자재와 식품 등의 수출도 크게 줄었기 때문이다. 글로벌이코노믹이 미국 인구조사국이 28일(이하...",
+      "pubDate": "Wed, 30 Dec 2026 02:02:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "AI 아이돌 데뷔 예능 ‘데뷔 못하면 데이터 삭제됩니다’ 30일 공개",
+      "link": "https://sports.khan.co.kr/article/202612300149003?pt=nv",
+      "description": "AI 연습생들 데뷔 과정을 담은 AI 리얼리티 콘텐츠 ‘데뷔 못하면 데이터 삭제됩니다’(이하 ‘데데삭’)가... 제작사 모다이브는 MBC 사내독립기업으로, 인공지능 기술과 지식재산권을 결합해 팬들이 캐릭터와 대화하고...",
+      "pubDate": "Wed, 30 Dec 2026 01:51:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "LPG중앙회, AX 등 디지털 전환 · 정보화 사업 가속화",
+      "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307680",
+      "description": "AX(AI Transformation) = 인공지능 AI 기술을 활용해 기업·기관·단체 등의 업무 방식과 조직 운영, 의사 결정 체계 등을 근본적으로 혁신하는 것을 의미한다. AX에서 X는 Transformation을 의미하는 약어로 영어권 국가에서...",
+      "pubDate": "Wed, 30 Dec 2026 01:50:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "'두번째 시그널' 10년 만에 종영",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313190",
+      "description": "인공지능(AI) 기술을 활용해 배우를 교체하는 방안까지 논의됐지만, 최종적으로는 작품의 완성도 등을 고려해 기존 촬영분을 유지하면서 일부 분량을 축소·편집하는 방향을 택했다. 이 과정에서 작품은 방송 전부터...",
+      "pubDate": "Wed, 30 Dec 2026 01:48:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "일 디지털청, 2027년도 예산안 9366억엔 각의 결정 '역대 최대 규모'",
+      "link": "https://zdnet.co.kr/view/?no=20261230014656",
+      "description": "일본 정부가 2027년도 디지털청 예산안을 역대 최대인 9366억엔 규모로 각의 결정하고 인공지능(AI) 기반 행정 전환에 속도를 낸다. 같은 날 내각부 인공지능전략본부와 우주개발전략본부도 서면 회람으로 관련...",
+      "pubDate": "Wed, 30 Dec 2026 01:47:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "[취재수첩] 공포영화보다 더 무서운 'AI 계급사회'",
+      "link": "https://www.hankyung.com/article/2026122991811",
+      "description": "그 근간에는 ‘인간이 인공지능(AI)을 통제할 수 있는가’ ‘그 통제권이 소수에게만 돌아가도 되는가’에 대한 두려움이 깔려 있다. 영화에는 당대의 시선이 반영된다. 2010년 개봉한 영화 ‘소셜네트워크’에서 마크...",
+      "pubDate": "Wed, 30 Dec 2026 01:45:00 +0900",
+      "relativeTime": "방금 전",
+      "hot": false
+    },
+    {
+      "title": "경복대 AID사업단, P-AI Automation 공모 성료…8개 팀 수상",
+      "link": "https://www.ekn.kr/web/view.php?key=20261230026069397",
+      "description": "남양주=에너지경제신문 강근주기자 경복대학교 AID사업단이 개최한 '2026년도 지능형 업무 프로세스 자동화 공모전(P-AI Automation)'에서 재학생 8개 팀이 수상하며 생성형 AI로 반복 업무를 자동화하는 실무 역량을...",
+      "pubDate": "Wed, 30 Dec 2026 01:36:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "머스크·저커버그 등 AI업계 수장 5명, 내년 2월 美 의회 선다",
+      "link": "https://www.news1.kr/world/usa-canada/6402353",
+      "description": "일론 머스크와 마크 저커버그, 샘 올트먼 등 인공지능(AI) 개발을 주도하는 빅테크 최고경영자(CEO) 5명이 내년 2월 미국 의회 증언대에 나란히 선다. 새해 하원 다수당이 되는 민주당이 AI 규제에 본격적으로 나서는...",
+      "pubDate": "Wed, 30 Dec 2026 01:32:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
+      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
+      "description": "더욱이 미국과 유럽 주요 국가들은 지금의 생성형 AI가 등장하기 훨씬 전인 10여 년 전부터 이러한 대비를 해왔다. 마틴은 과도한 공포 조성이 현장에서 일하는 보안 담당자들에게 무력감을 심어주고, 정부의 합리적인...",
+      "pubDate": "Wed, 30 Dec 2026 01:32:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "서울랜드, 2027년 양의 해 맞아 '운수대통 신년축제' 개최",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217598",
+      "description": "방문객들의 추억이 담긴 사진을 인공지능(AI) 영상으로 재구성한 특별 영상 상영회를 비롯해 DJ 파티와 카운트다운, 불꽃쇼 등이 진행된다. 겨울철 대표 콘텐츠인 눈썰매장도 30일부터 운영한다. 약 8500㎡ 규모의...",
+      "pubDate": "Wed, 30 Dec 2026 01:30:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "Nvidia Commits $30 Billion to OpenAI as Startup Investments Expand",
+      "link": "https://econotimes.com/Nvidia-Commits-30-Billion-to-OpenAI-as-Startup-Investments-Expand-1790525",
+      "description": "The maker of ChatGPT identified Nvidia as a $30 billion investor in February, alongside SoftBank and Amazon. The investment adds to an infrastructure relationship between the two companies. In...",
+      "pubDate": "Wed, 30 Dec 2026 01:20:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "[여행업계 HOT 뉴스] \"기분 따라 떠나고, 일은 AI에 맡긴다\"…2027년 여행...",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156873",
+      "description": "휴가 중에도 쏟아지는 업무 이메일을 처리하기 위해 노트북을 챙기던 직장인들은 이제 인공지능(AI)에게... 감정 상태에 맞춰 여행지를 추천해 주는 검색 도구를 쓰고 싶다는 응답도 한국은 89%(글로벌 76%)에...",
+      "pubDate": "Wed, 30 Dec 2026 01:14:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "PF 부실에 다시 고금리…부동산신탁·저축은행 회복 요원",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=01266086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "생성형 AI를 활용해 제작한 인포그래픽. 29일 한국기업평가, 한국신용평가, NICE신용평가 등 국내 신용평가 3사는 모두 부동산신탁업의 내년 신용도 전망을 ‘부정적’으로 평가했다. 나신평은 저축은행에도 부정적...",
+      "pubDate": "Wed, 30 Dec 2026 01:08:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입",
+      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50343",
+      "description": "플러스AI에 따르면 하이퍼파운드리는 자체 자율주행(AV) 데이터, 라벨링 도구, 파운데이션 모델, 시뮬레이션 환경, 시스템 엔지니어링 역량 및 관련 개발 서비스를 통합할 수 있는 모듈형·맞춤형 피지컬 AI...",
+      "pubDate": "Wed, 30 Dec 2026 00:58:00 +0900",
+      "relativeTime": "1시간 전",
+      "hot": false
+    },
+    {
+      "title": "연말연시 피싱 기승…신고·예방법?",
+      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313183",
+      "description": "최근에는 생성형 AI를 활용해 실제 기업과 공공기관의 안내문처럼 자연스러운 문장을 작성하고, 공식 홈페이지와 유사한 가짜 사이트를 제작하는 사례도 나타나고 있다. 과거에는 어색한 문장이나 오탈자로 피싱 여부를...",
+      "pubDate": "Wed, 30 Dec 2026 00:44:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "“AI 비서 눈에 띄려면… 영업 기술 알려드립니다”",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/30/HEB3FN67RVEZ3LUBSRPKFH5D24/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "description": "IT 기업, AI 상대 영업 ‘B2A’ 시대 미국 인공지능(AI) 검색 최적화 스타트업 프로파운드는 최근 AI 코딩 도구가 고객사 제품 대신 경쟁사 제품을 추천하는 이유를 분석해 주는 서비스를 공개했다. 앤스로픽의 ‘클로드...",
+      "pubDate": "Wed, 30 Dec 2026 00:35:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "AI 인재 키우는 삼성 ‘SSAFY’… 취업자 1만명 넘었다",
+      "link": "https://www.donga.com/news/Economy/article/all/20261229/135286726/2",
+      "description": "엔비디아의 고성능 그래픽처리장치(GPU) ‘H200’을 추가 도입했고, 앤스로픽의 AI 코딩 도구 ‘클로드 코드’도 전 교육생에게 지원했다. 학습 지원 범위는 수료 이후 구직 단계까지 넓혔다. 삼성은 지난달 학습...",
+      "pubDate": "Wed, 30 Dec 2026 00:31:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "애큐온저축은행, 빅데이터 플랫폼 자체 구축…AI 업무 활용 확대",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156844",
+      "description": "이중 검증을 마친 데이터는 사내 생성형 AI 서비스인 '애큐온GPT'와 연계해 실제 업무에 활용하고 있다. 임직원은 질문을 입력하는 것만으로 내부 규정과 업무 매뉴얼 등 사내 정보를 조회할 수 있다. 애큐온저축은행은...",
+      "pubDate": "Wed, 30 Dec 2026 00:24:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[AI상보] '롱·킹 55점 합작' KCC, 마카오 96-92 제압…EASL 4연승·PO 진출...",
+      "link": "https://www.newspim.com/news/view/20261229001249",
+      "description": "1월 13일 부산에서 최준용이 소속된 일본 나가사키 벨카와 조별리그 5차전을 치른다. *위 내용은 생성형 AI로 작성한 경기 상보 [명령어 : 12월 29일 부산 KCC와 마카오 호우촌의 EASL 경기 내용을 정리해줘=CHAT GPT]",
+      "pubDate": "Wed, 30 Dec 2026 00:19:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "오늘의 MBTI 운세 12월 30일 수요일",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=433250",
+      "description": "- 생활 리듬: 휴식 시간도 일정에 표시해 지켜 보자. ※ 이 기사는 생성형 AI를 활용해 구성했습니다. 서로 다른 성격유형을 다양한 모양으로 표현한 이미지. (그래픽=비건뉴스·AI 생성)",
+      "pubDate": "Wed, 30 Dec 2026 00:12:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 12월 30일 띠별 점심메뉴…일반·채식 추천",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=433252",
+      "description": "채식 메뉴: 두부·토마토 쌀국수(채수·피시소스 제외) ※ 띠별 운세와 점심 메뉴 제안은 오락·참고용입니다. 원고 구성에 생성형 AI를 활용했습니다. 일반 메뉴와 채식 메뉴를 함께 표현한 이미지. (그래픽=비건뉴스·AI 생성)",
+      "pubDate": "Wed, 30 Dec 2026 00:12:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "시민정보화교육, 내년부터 AI·디지털 교육 전환",
+      "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408232",
+      "description": "서귀포시는 특히 △스마트폰&AI 기초 △소상공인 맞춤 초보자를 위한 AI 활용 △AI로 홍보물 만들기 등 17개 AI 과정 98회를 편성, 생성형 AI를 쉽게 접하고 실생활과 경영에 활용할 수 있도록 지원했다. 내년에는...",
+      "pubDate": "Wed, 30 Dec 2026 00:12:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "오늘의 별자리 운세 12월 30일 수요일",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=433249",
+      "description": "행운의 색: 초콜릿색 오늘의 아이템: 탁상 달력 오늘의 흐름: 마무리 ※ 이 기사는 생성형 AI를 활용해 구성했습니다. 별자리 원판과 밤하늘을 표현한 이미지. (그래픽=비건뉴스·AI 생성)",
+      "pubDate": "Wed, 30 Dec 2026 00:10:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "설비 줄여도 공급과잉, 이익 늘어도 빚…석유화학·건설 내년도 ‘흐림...",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=01095526645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "description": "생성형 인공지능(AI)으로 제작한 인포그래픽. 석유화학업계의 올해 상반기 실적 반등도 오래가지 못했다. 미국과 이란의 전쟁으로 제품 가격이 뛰면서 싸게 사둔 원재료의 투입 시차 효과를 봤지만 3분기 들어 다시...",
+      "pubDate": "Wed, 30 Dec 2026 00:07:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[석호익 IT칼럼] 정미년 새해의 정보통신 전망과 우리의 대응",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3461739",
+      "description": "AI 분야는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 에이전틱 AI와 로봇·피지컬 AI로 발전할 것이다. 제조·물류·의료·금융 등 산업 현장에서 AI가 업무를 보조하는 수준을 넘어 생산공정과 서비스를 직접...",
+      "pubDate": "Wed, 30 Dec 2026 00:02:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[2026 가요 결산] BTS 귀환부터 아이돌 월간 탈퇴·AI 1위 쇼크까지…격...",
+      "link": "https://www.ajunews.com/view/20261229164710633",
+      "description": "[사진=SBS] 가수 없는 음악방송 1위…AI 보컬 '머무르' 파장과 음저협 기준 개정 올해 가요계에 가장 큰 충격을 안긴 사건은 생성형 AI 음악의 본격적인 제도권 차트 진입이었다. 프로듀싱팀 글로리웨이브사운드의 AI 보컬...",
+      "pubDate": "Wed, 30 Dec 2026 00:02:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 말띠 12월 30일 하루의 운세",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574059",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 말띠의 12월 30일 오늘의 운세를 공개한다. 말은 넓은 세상을 향해 나아가는 자유와 활력의 상징이다. 새로운 출발을 앞두고...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 소띠의 12월 30일 운세 공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574061",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 소띠의 12월 30일 오늘의 운세를 공개한다. 소는 꾸준한 노력과 책임감으로 삶의 토대를 다지는 존재이다. 한 해 동안...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 호랑이띠의 12월 30일 운세가 전하는 메시지...",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574060",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 호랑이띠의 12월 30일 오늘의 운세를 공개한다. 호랑이는 강인한 의지와 용기, 독립적인 정신을 상징한다. 한 해를...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 쥐띠의 12월 30일 흐름 공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574068",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 쥐띠의 12월 30일 오늘의 운세를 공개한다. 쥐는 민첩한 판단과 뛰어난 적응력으로 변화 속에서 기회를 발견하는 존재이다....",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?partner=naver",
+      "description": "Since OpenAI’s introduction of ChatGPT in November 2022, Congress has struggled to regulate A.I. Although lawmakers have introduced bills to address concerns that models like Anthropic’s...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 양띠의 12월 30일 하루 흐름 공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574063",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지] 양띠의 12월 30일 오늘의 운세를 공개한다. 양은 온화한 성품과 조화로운 관계를 상징하며 서로의 마음을 연결하는 존재이다. 한 해의 마지막을 앞두고...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 뱀띠 12월 30일 하루 운세 대공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574069",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 뱀띠의 12월 30일 오늘의 운세를 공개한다. 뱀은 깊은 통찰과 신중한 판단, 내면의 성숙을 상징한다. 한 해의 마지막을...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 닭띠 12월 30일 운세 대공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574065",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 닭띠의 12월 30일 오늘의 운세를 공개한다. 닭은 부지런함과 정확한 판단, 새로운 하루를 준비하는 질서의 상징이다. 한 해의...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 원숭이띠의 12월 30일 운세 공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574067",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 원숭이띠의 12월 30일 오늘의 운세를 공개한다. 원숭이는 재치와 창의적인 사고로 변화에 적응하는 능력을 상징한다. 한 해...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 개띠의 12월 30일 하루 흐름 공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574066",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 개띠의 12월 30일 오늘의 운세를 공개한다. 개는 변함없는 신뢰와 의리, 소중한 관계를 지켜가는 책임감의 상징이다. 한 해...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 토끼띠 12월 30일 하루의 운세 공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574062",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 토끼띠의 12월 30일 오늘의 운세를 공개한다. 토끼는 섬세한 감성과 부드러운 소통으로 주변과 조화를 이루는 존재이다....",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 용띠 12월 30일 운세 흐름 정리",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574064",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 용띠의 12월 30일 오늘의 운세를 공개한다. 용은 높은 이상과 도전 정신, 새로운 가능성을 향한 열망을 상징한다. 새해를...",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[오늘의 운세] 띠별 운세, 돼지띠 12월 30일 운세 대공개",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574058",
+      "description": "|중앙이코노미뉴스 조용우 기자|[사진=챗지피티(ChatGPT) 생성 이미지][중앙이코노미뉴스 조용우] 돼지띠의 12월 30일 오늘의 운세를 공개한다. 돼지는 풍요와 관용을 상징하며 일상에서 소박한 행복을 발견하는 존재이다....",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 +0900",
+      "relativeTime": "2시간 전",
+      "hot": false
+    },
+    {
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...AMD·마이크론 하락·美 국채금...",
+      "link": "https://www.newspim.com/news/view/20261229001244",
+      "description": "ChatGPT AI 모델이 적용됐습니다. 상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해 보기 바랍니다.  29일(현지시간) 뉴욕 증시 개장을 앞두고 엔비디아가 강보합세를 나타내는 가운데...",
+      "pubDate": "Tue, 29 Dec 2026 23:32:00 +0900",
+      "relativeTime": "3시간 전",
+      "hot": false
+    },
+    {
+      "title": "[취재수첩] AGI의 병목, 다름 아닌 '인간'",
+      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030599",
+      "description": "필자는 다달이 16만 원가량을 지불하고 인공지능(AI) 서비스를 구독 중이다. 최근 이 녀석과 모처럼 의견의... 모델 '클로드(Claude)'와 함께 리만가설의 증명을 발견했다고 발표했다. 독일의 수학자 베른하르트 리만이 지난...",
+      "pubDate": "Tue, 29 Dec 2026 21:26:00 +0900",
+      "relativeTime": "5시간 전",
+      "hot": false
+    },
+    {
+      "title": "AI가 창업 파트너로… 순천대 \"지역주민 창업 문턱 낮춘다\"",
+      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156962",
+      "description": "사진=순천대 국립순천대학교가 생성형 인공지능(AI)을 활용해 지역주민의 아이디어를 실제 사업으로 잇는... 이어 플로우(Flow)로 브랜드·제품 콘셉트를 잡고, 클로드(Claude)와 캔바(Canva)를 활용해 사업계획서와...",
+      "pubDate": "Tue, 29 Dec 2026 21:06:00 +0900",
+      "relativeTime": "5시간 전",
+      "hot": false
+    },
+    {
+      "title": "청주대, 충북 청소년 60명 대상 'AI·SW 비전 캠프' 운영",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509849",
+      "description": "교육에는 제미나이(Gemini), 나노바나나 프로(Nano Banana Pro), 클로드(Claude), 노트북LM(NotebookLM) 등 다양한 생성형 AI 서비스가 쓰였다. 박상성 청주대 SW중심대학사업단장은 이번 캠프가 지역 청소년들이 AI·SW 기술을...",
+      "pubDate": "Tue, 29 Dec 2026 21:00:00 +0900",
+      "relativeTime": "5시간 전",
+      "hot": false
+    },
+    {
+      "title": "삼성 SSAFY 누적 취업자 1만명 돌파…AI 교육에 H200·클로드 코드 도입",
+      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574134",
+      "description": "15기부터 모든 교육생이 프로젝트 수행 과정에서 앤트로픽의 AI 코딩 에이전트 '클로드 코드(Claude Code)'를 활용할 수 있도록 지원했다. 클로드 코드는 자연어로 개발 작업을 지시하면 코드를 작성하고 오류를...",
+      "pubDate": "Tue, 29 Dec 2026 19:54:00 +0900",
       "relativeTime": "6시간 전",
-      "hot": true
+      "hot": false
     },
     {
-      "title": "[단독] ‘AI 커닝’ 세무사 수석, 혼자 한 게 아니었나…여자친구 압수...",
-      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750580&ref=A",
-      "description": "경찰이 인공지능(AI)을 이용한 부정행위로 세무사 시험에 수석 합격한 한 모 씨의 지인이 한 씨 범행을 도운 정황을 포착하고 압수수색에 나섰습니다. 서울경찰청 광역수사단 공공범죄수사대는 오늘(29일) 한 씨...",
-      "pubDate": "Tue, 29 Dec 2026 10:24:00 +0900",
+      "title": "청주대, 청소년 AI·SW 비전 캠프 성료",
+      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120574",
+      "description": "이번 교육에는 제미나이(Gemini), 나노바나나 프로(Nano Banana Pro), 클로드(Claude), 노트북LM(NotebookLM) 등 다양한 생성형 AI 서비스가 활용됐다. 청주대 박상성 SW중심대학사업단장은 \"이번 캠프가 지역 청소년들이...",
+      "pubDate": "Tue, 29 Dec 2026 19:40:00 +0900",
       "relativeTime": "7시간 전",
-      "hot": true
-    },
-    {
-      "title": "진주시의회, AI 활용 의정자료 관리 방안 모색",
-      "link": "http://www.gndomin.com/news/articleView.html?idxno=502980",
-      "description": "/진주시의회 진주시의회가 인공지능(AI) 기반의 의정자료 관리 시스템 도입을 적극 검토하며, 예산 심사와 행정사무감사의 전문성 강화에 나섰다. 확대의장단과 의회운영위원회는 지난 28일 서울특별시의회와...",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
       "hot": false
     },
     {
-      "title": "올해 주가상승률 1위는 '안랩'…전선주도 '훨훨'",
-      "link": "https://www.ajunews.com/view/20261229153712215",
-      "description": "아주경제=양보연 기자 byeony@ajunews.com 올해 국내 증시 상승률 1위 종목은 인공지능(AI) 해킹 위협에 맞설 차세대 보안 개발 관련 테마주인 안랩이 차지했다. 삼성전자·SK하이닉스 등 반도체 관련주의 변동성이...",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
+      "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+      "link": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html?partner=naver",
+      "description": "ChatGPT predicted “functional everyday eating.” Gemini promised “bite-sized indulgence.” Claude foresaw “familiar comfort foods with a twist.” Were all the bots sitting in the same...",
+      "pubDate": "Tue, 29 Dec 2026 19:03:00 +0900",
+      "relativeTime": "7시간 전",
       "hot": false
     },
     {
-      "title": "인하공전항공경영학과 장종원, 수익경영관리자 1급 국내 최초 합격",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795850",
-      "description": "이휘영 교수는 \"수익경영은 인공지능과 빅데이터를 활용해 기업의 한정된 자원을 효율적으로 운영하고 수익성을 극대화하는 미래 서비스산업의 핵심 전문직무\"라며, \"이번 국내 최초 1급 자격 취득을 계기로 AI 기반...",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
+      "title": "PC 고유번호부터 백신·VPN까지...클로드, 사생활 감시 논란에 정보 수집...",
+      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322912",
+      "description": "생성형 인공지능(AI) '클로드(Claude)' 개발사 앤트로픽이 이용자 컴퓨터의 고유 식별정보는 물론 보안 설정과 네트워크 환경까지 수집한 사실이 드러나 사생활 침해 논란에 휩싸였다. 앤트로픽은 계정 부정 이용을...",
+      "pubDate": "Tue, 29 Dec 2026 18:50:00 +0900",
+      "relativeTime": "7시간 전",
       "hot": false
     },
     {
-      "title": "독자 로켓 쏘고 무인기엔 AI…한화, 미래戰 선점 가속",
-      "link": "https://www.sedaily.com/article/20132321?ref=naver",
-      "description": "한화(000880)가 독자 우주발사체와 자율전투 인공지능(AI)을 앞세워 미래전 기술 개발에 속도를 낸다. 개별 무기의 성능 경쟁을 넘어 무인체계를 고도화하고 병력·위성과 하나로 연결해 차세대 방산 시장을...",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
+      "title": "1년 새 매출 28배, 투자기관 63곳 확보…애즈플로우가 비상장기업 데이...",
+      "link": "https://www.venturesquare.net/1140796/",
+      "description": "팩트시트 MCP 대시보드 화면 (자료 제공: 애즈플로우) 올해 기업 데이터 공급 고객사 3곳을 확보한 데 이어 클로드(Claude)와 챗GPT(ChatGPT)에서 팩트시트 데이터를 조회할 수 있는 MCP(Model Context Protocol) 커넥터 ‘AI Agent...",
+      "pubDate": "Tue, 29 Dec 2026 18:16:00 +0900",
+      "relativeTime": "8시간 전",
       "hot": false
     },
     {
-      "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파… 피지컬 AI 교육 강...",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3461716",
-      "description": "삼성이 청년 소프트웨어(SW)·인공지능(AI) 인재 양성을 위해 운영하는 삼성청년SW·AI아카데미(SSAFY)의 누적 취업자가 출범 8년 만에 1만명을 넘어섰다. 산업계의 AI 전환에 맞춰 로봇 팔을 활용한 피지컬 AI 실습 등...",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "경북도 적극행정 공무원 4명·우수팀 1곳 선정…적극행정 성과 빛났다",
-      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096000",
-      "description": "행정지원과 왕영훈 기록연구사는 생성형 AI를 활용한 업무 자동화로 행정 효율성을 높이고 예산을 절감했다. 경제혁신추진단 박근배 주무관은 중단 위기에 놓인 강동 연료전지발전소 건립사업을 정상화했으며...",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "하나금융, 장애인 복지시설 15곳에 휠체어 리프트 차량 등 지원...11월 '...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291737469090d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 최수아 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "삼양그룹, 사회복지공동모금회에 이웃사랑성금 3억원 기탁...11월 '사회...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291738094414d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 임예린 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:10:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "유방촬영술 판독에 AI 쓰려면 ‘추가 비용’… “건강 불평등 우려”",
-      "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902954.html",
-      "description": "의료 인공지능(AI)이 발전하고 있지만, 기술의 수혜를 누구나 누리는 것은 아니다. 해외 매체 ‘타임스 유니온’은 의료 AI 사용에 부과되는 추가 비용으로 인해 AI 검진을 고사한 여성의 사례를 26일(현지시각) 보도했다....",
-      "pubDate": "Tue, 29 Dec 2026 18:09:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "인하대병원, 구글 워크스페이스 전 직원 대상 서비스 시작",
-      "link": "https://www.medigatenews.com/news/3912072955",
-      "description": "병원은 지난달 생성형 인공지능(AI) 제미나이(Gemini)와 제미나이 노트북을 전 직원에게 먼저 도입했다. 이번에는 클라우드 기반 협업 플랫폼인 구글 워크스페이스를 전 직원에게 열었다. 병원 측에 따르면 이메일과 전화...",
-      "pubDate": "Tue, 29 Dec 2026 18:09:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "iM금융, 황병우 연임에 CEO 유임…AX·자본시장은 외부 수혈",
-      "link": "https://dealsite.co.kr/articles/175526",
-      "description": "유임시키고 인공지능 전환(AX)과 자본시장 부문에는 외부 전문가를 전진 배치했다. 기존 경영진을... iM뱅크는 디지털BIZ그룹을 AX혁신그룹으로 바꾸고 하부 AX추진부에 AI·디지털 기획 기능을 통합했다. 수도권그룹 내...",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "한국농수산식품유통공사, 내년 외식 트렌드 10대 키워드 선정…‘슬림 ...",
-      "link": "https://www.lawissue.co.kr/view.php?ud=202612291102059083f34b3b3f63_12",
-      "description": "수익성 악화로 신규 출점보다 기존 매장과 메뉴 개선에 집중하고 식재료 발주부터 경영 분석까지 인공지능(AI) 활용 범위를 넓힐 것으로 전망된다. 키워드별 사례와 활용 방안을 담은 ‘2027 국내외 외식 트렌드’...",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "삼성전자 DX 부문, 사내 업무용 AI 에이전트 '스피카' 도입",
-      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322911",
-      "description": "삼성전자가 사내 업무용 인공지능(AI) 에이전트를 처음 도입했다. 29일 업계에 따르면 삼성전자는 이달부터 디바이스경험(DX) 부문에서 업무용 AI 에이전트 '스피카'를 사용하고 있다. 스피카는 PC 작업을 자동화하는...",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "양재영 농협캐피탈 신임 대표, 우량자산 중심 내실 성장에 방점",
-      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316142",
-      "description": "인공지능 전환(AX)에 발맞춘 인재 육성에도 힘을 쏟는다. 기업금융·투자금융·여신심사·리스크관리 등 4대 핵심 부문의 직무 전문성을 높이는 한편 임직원의 AI 활용 역량을 강화하기 위한 교육 방안도 마련할 방침이다....",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "[미리보는 CES 2027] 휴머노이드, 공장으로 향하다 ③",
-      "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200920",
-      "description": "인공지능(AI)이 인간의 질문에 답변하고 문서를 작성하는 단계를 넘어 현실 세계에서 직접 노동을 수행하는 시대로 접어들고 있다. 생성형 AI의 등장으로 인간의 지적 노동을 대체하거나 보완할 수 있는 가능성이...",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "[신년사] 최기영 봉화군수 \"5대 군정 가치, 구체적 성과로 실현\"",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3461674",
-      "description": "최 군수는 \"인구구조의 변화와 지역 간 불균형, 인공지능(AI)을 비롯한 기술의 발전은 우리에게 새로운 사고와 변화를 요구하고 있다\"며 \"익숙한 방식과 관행만으로는 봉화의 미래를 준비할 수 없지만 시대가 변하더라도...",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "신한은행, 조직개편 단행…자산관리·퇴직연금 경쟁력 강화",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=762685",
-      "description": "인공지능(AI)·디지털 기술의 사업 활용도를 높이는 한편 정보보호와 금융소비자보호 체계도 강화한다. 이번 조직개편은 '가장 신뢰받는 선한은행'이라는 핵심가치 아래 신한금융그룹의 경영전략과 연계해 고객 중심의...",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "빙그레, '제3회 부라보콘 전국 어린이 바둑대회' 성료...11월 '부라보콘...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291736168918d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 임예린 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "웰컴저축은행, 전 영업점 '한파 쉼터'로 개방...11월 포스팅 절반 넘게 ...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291735547206d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 최수아 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "케이뱅크, 인뱅 유일 법인 고객용 기업뱅킹 전면 개편...11월 '기업뱅킹...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291736367375d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 최수아 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "한화시스템, 유·무인 복합체계 이끌 '자율전투 AI' 개발 착수...11월 '드...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291736561308d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 임예린 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "경북도, 해양 신기술 실증·재난통신 개선 이끈 '적극행정' 공무원 선정",
-      "link": "https://www.bzeronews.com/news/articleView.html?idxno=827385",
-      "description": "행정지원과 왕영훈 기록연구사는 생성형 AI를 활용해 업무 시스템과 기록관리 교육용 웹툰을 제작하고, 포상·문서 배부·주차 관리 등 반복 업무를 자동화했다. 본청을 직접 방문해 도장을 받아야 했던 절차도 개선했다....",
-      "pubDate": "Tue, 29 Dec 2026 18:08:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "노타, ICLR서 GPU 메모리 절감·AI 모델 경량화 논문 2편 채택",
-      "link": "https://www.etnews.com/20261229000454",
-      "description": "노타는 국제표현학습학회(ICLR)에 인공지능(AI) 모델 구동에 필요한 그래픽처리장치(GPU) 메모리 절감 기술과 AI 모델 경량화 기술을 다룬 논문이 채택됐다고 29일 밝혔다. 채택된 논문은 AI가 문서를 읽는 데 필요한 GPU...",
-      "pubDate": "Tue, 29 Dec 2026 18:07:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "제일제면소, 붉은 양의 해 '한우왕만두 칼국수' 등 신메뉴 선봬...11월 '...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291735318447d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 임예린 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:06:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "[오늘 뭐했니?] 카카오",
-      "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47594",
-      "description": "카카오 김지현 이모티콘트라이브 리더는 \"생성형 AI 등 새로운 기술이 확산되는 가운데, 창작자의 권리를 보호하고 서로의 저작물을 존중하는 문화가 건강한 이모티콘 생태계의 기반\"이라며 \"앞으로도 창작 현장의...",
-      "pubDate": "Tue, 29 Dec 2026 18:06:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "부영그룹 창신대, 'CSU-AI Edu SHIFT Forum' 개최...11월 'AI' 관심도 두배...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291735117738d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 임예린 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:06:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "반도건설, 고객 참여형 콘텐츠로 온라인 홍보 성과 확대...11월 '콘텐츠'...",
-      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291734566162d0a8833aad_23",
-      "description": "※ 데이터 기사는 빅데이터 분석 시스템과 생성형 AI를 활용해 자료를 분석하고 초안을 작성했으며, 빅데이터뉴스 담당 기자의 사실확인과 편집을 거쳐 보도됐습니다. 임예린 빅데이터뉴스 기자",
-      "pubDate": "Tue, 29 Dec 2026 18:06:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "정지선 요리사 vs AI! 직접 맛보니…누가 이겼을까?",
-      "link": "https://www.korea.kr/news/reporterView.do?newsId=148977926&call_from=naver_news",
-      "description": "우리가 한글과 산수를 익히고 인터넷을 배웠듯, AI도 누구나 일상에서 배우고 활용하는 도구로 자리 잡게 하는 계기를 마련했다. AI 기술이 발전할수록 그 편리함과 즐거움을 누리는 사람도 많아지길 기대한다. ☞ '2026...",
-      "pubDate": "Tue, 29 Dec 2026 18:04:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "K예술 새 시대 연 정명훈·이창동·BTS…AI가 뒤흔든 출판·음악계",
-      "link": "https://www.hankyung.com/article/2026122992861",
-      "description": "‘인간의 사상 또는 감정을 표현한 창작물’을 저작물로 보는 저작권법 원칙을 AI 음악에 적용했다. AI를 새로운 창작 도구로 수용하면서도 인간 창작자의 권익을 보호하는 제도적 기반이 될지 관심이 쏠린다.",
-      "pubDate": "Tue, 29 Dec 2026 18:04:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "[논설실의 서가] AI가 만든 시험을 이해하고 검증하는 방법",
-      "link": "https://www.dt.co.kr/article/12103069?ref=naver",
-      "description": "아무리 정교한 AI라도 이러한 조건을 충족하지 못한다면 좋은 평가 도구라 할 수 없다. AI 시대에는 시험을 잘 치르는 능력 못지않게 시험 자체를 이해하고 평가 결과의 적절성을 판단하는 ‘평가 문해력’이 중요해진다....",
-      "pubDate": "Tue, 29 Dec 2026 18:03:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "국립창원대 SW중심대학사업단, 창원시민 AI·SW 경진대회 개최",
-      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030702",
-      "description": "참가자들이 생성형 AI 도구를 업무와 일상에 직접 적용하고, 팀별 결과물을 제작해 겨루는 실습형 프로그램으로 운영됐다. 대학생 중심이던 AI·SW 교육 대상을 시민으로 확대해 전공과 관계없이 누구나 AI를 활용해...",
-      "pubDate": "Tue, 29 Dec 2026 18:02:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "AI인재 키우는 ‘삼성 SSAFY’…청년 취업자 1만명 배출",
-      "link": "https://www.sedaily.com/article/20132304?ref=naver",
-      "description": "엔비디아 그래픽처리장치(GPU) ‘H200’, 스스로 로봇을 설계·구현할 수 있는 실습용 AI 로봇 팔, 최신 AI 코딩도구 ‘클로드 코드’까지 취업준비생이 접하기 어려운 AI 인프라를 지원하는 것이 특징이다. 매달...",
-      "pubDate": "Tue, 29 Dec 2026 18:00:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "오늘N 맛집 소개, 통일촌 7가지 버섯 두부전골과 60년 씨간장 밥상…주...",
-      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639850",
-      "description": "자료사진 AI가 생성한 이미지 29일 방송되는 MBC '오늘N' 2846회에서는 경기도 파주시 최북단 통일촌의 콩 요리... 뜨거운 모래를 담은 화덕 위에서 튀르키예 전통 커피 도구인 제즈베를 움직여 내리는 모래 커피가 이곳의...",
-      "pubDate": "Tue, 29 Dec 2026 18:00:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "日 전자정부 해킹 여파 해 넘긴다…여권·연금 온라인 신청 차질",
-      "link": "https://www.itdaily.kr/news/articleView.html?idxno=244044",
-      "description": "(사진: 일본 디지털청, AI 활용 번역·재구성)  일본에서 전자정부 시스템 해킹 사고 여파로 행정 서비스... 10월에는 홈페이지 제작 도구 공급사가 해킹을 당해 디지털청 홈페이지에 접수된 문의 등 최대 1만3323건이 유출...",
-      "pubDate": "Tue, 29 Dec 2026 17:58:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "카카오 '하츠' 출격…5000만 카톡 업고 AI 비서 판 흔들까",
-      "link": "https://www.newsis.com/view/NISX20261229_0003927595",
-      "description": "내년 상반기에는 하츠에 브라우저 유즈와 AI 전화 기능을 적용하고 기존 AI 서비스인 '카나나 인 카카오톡'과 PC 업무 자동화 도구 '칸바스' 등을 하츠로 연결·통합할 계획이다. 스마트폰부터 PC까지 기기에 관계없이...",
-      "pubDate": "Tue, 29 Dec 2026 17:57:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "클로드 구독 취소·환불 얘기까지…앤트로픽에 무슨 일이",
-      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106383",
-      "description": "학습용 데이터 구축과 텍스트를 AI가 처리할 수 있는 단위로 나누는 토큰화 도구 개발, 모델 구조 설계, 학습 효율 개선 등 LLM 개발에 필요한 핵심 기술 상당수가 여기에 포함된다. 오퍼스 5.6은 이용자의 요청이...",
-      "pubDate": "Tue, 29 Dec 2026 17:56:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "HBM 용량 한계 뚫을 ‘3D D램’…“삼전·SK하닉, 기술 경쟁 한발 앞섰다...",
-      "link": "https://www.dt.co.kr/article/12103064?ref=naver",
-      "description": "SK하이닉스는 지난 15일(현지시간) 미국 샌프란시스코에서 열린 국제전자소자학회(IEDM)에서 AI 서비스별로 최적화된 HBM을 설계하기 위한 시뮬레이션 도구를 공개했다. 시뮬레이션 결과 서비스 특성에 맞는 메모리를...",
-      "pubDate": "Tue, 29 Dec 2026 17:56:00 +0900",
-      "relativeTime": "방금 전",
+      "title": "삼성청년SW·AI아카데미, 누적 취업자 1만600명…피지컬 AI 시대 실전형...",
+      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43459",
+      "description": "15기부터는 모든 교육생에게 앤트로픽(Anthropic)의 에이전틱 AI 코딩 도구 '클로드 코드(Claude Code)' 사용 환경도 제공했다. 자연어 기반 코드 생성과 오류 수정 등을 활용해 비전공 교육생도 AI와 협업하며 실제...",
+      "pubDate": "Tue, 29 Dec 2026 18:12:00 +0900",
+      "relativeTime": "8시간 전",
       "hot": false
     },
     {
@@ -342,23 +502,15 @@
       "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=411745",
       "description": "시트(Claude Sheets)'는 그 자리를 대화로 바꾸려 합니다. ■ 무료 계정에도 열렸다 필자는 이번 소식에서 '무료'라는 두 글자를 먼저 봤습니다. 지금까지 스프레드시트에 AI를 붙이려면 별도 유료 도구나 설정이...",
       "pubDate": "Tue, 29 Dec 2026 17:38:00 +0900",
-      "relativeTime": "방금 전",
+      "relativeTime": "9시간 전",
       "hot": false
     },
     {
-      "title": "[위클리AI] 똑똑한 AI 넘어, 믿을 수 있는 AI로···구글·오픈AI·메타...",
-      "link": "https://it.donga.com/110277/",
-      "description": "챗GPT, 이제 소리까지 만든다···오픈AI 사운드 생성 기능 도입 글로벌 AI 기업 오픈AI(OpenAI)가 챗GPT(ChatGPT)의 워크(Work)와 코덱스(Codex)에 사운드 생성 기능을 12월 23일 도입했습니다. 게임이나 영상, 애니메이션을 만드는...",
-      "pubDate": "Tue, 29 Dec 2026 17:30:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "삼성 청년SW·AI아카데미 15기 수료...누적 취업자 1만 명 돌파",
+      "title": "삼성 청년SW·AI아카데미 15기 수료...누적 취업자 1만 명 넘어",
       "link": "http://www.popcornnews.net/news/articleView.html?idxno=145839",
       "description": "모든 교육생이 AI 코딩 도구인 '클로드 코드(Claude Code)'를 활용할 수 있도록 지원해 비전공자도 AI와 협업해 서비스를 개발할 수 있는 환경을 마련했다. 기업과 연계한 실무 교육도 확대했다. 15기 교육생들은 30여...",
       "pubDate": "Tue, 29 Dec 2026 17:30:00 +0900",
-      "relativeTime": "방금 전",
+      "relativeTime": "9시간 전",
       "hot": false
     },
     {
@@ -366,159 +518,7 @@
       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143403",
       "description": "엔비디아의 고성능 GPU H200을 추가 도입하고 전체 교육생에게 자연어로 코드 작성과 오류 수정 등을 지시할 수 있는 AI 개발 도구 '클로드 코드(Claude Code)' 사용도 지원한다. 기업 현장의 문제를 기술로 해결하는...",
       "pubDate": "Tue, 29 Dec 2026 17:28:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "LG CNS, 잇단 보안사고…제조업 등 고객사 위험 노출",
-      "link": "https://www.newspost.kr/news/articleView.html?idxno=228917",
-      "description": "해당 솔루션으로는 스마트팩토리 플랫폼 FACTOVA(Control, MES, View)를 비롯해 DevOn(BizActor, NCD), 라이프케어, EAP, DAP-MLDL, ChatGPT Enterprise 등이 있었다. 회사는 이와 관련해 이름·사번 등 개인정보 유출 가능성을...",
-      "pubDate": "Tue, 29 Dec 2026 17:26:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파... 취업률 85%",
-      "link": "https://www.meconomynews.com/news/articleView.html?idxno=205300",
-      "description": "또한 이번에 수료한 15기부터는 모든 교육생이 프로젝트 수행 과정에서 AI 코딩 도구 '클로드 코드(Claude Code)'를 활용할 수 있도록 지원했다. 클로드 코드는 개발자가 한국어 등 일상 언어로 작업을 지시하면 AI가...",
-      "pubDate": "Tue, 29 Dec 2026 17:18:00 +0900",
-      "relativeTime": "방금 전",
-      "hot": false
-    },
-    {
-      "title": "삼성·삼성화재, SSAFY 15기 수료식 개최·겨울철 차량 구동방식별 미끄...",
-      "link": "https://www.wsobi.com/news/articleView.html?idxno=400968",
-      "description": "또 이번에 수료한 15기부터는 전 교육생이 프로젝트 수행 과정에서 최신 AI 코딩 도구 '클로드 코드(Claude Code)'를 활용할 수 있도록 지원했다. 클로드 코드는 개발자가 한국어 등 일상 언어로 작업을 지시하면 AI가...",
-      "pubDate": "Tue, 29 Dec 2026 17:08:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "\"하루 204만명이 쓴다\"...피클, 개인화 AI 앱 6종 중 사용자 선두",
-      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192893",
-      "description": "AI 에이전트'의 주간 활성 사용자(WAU)는 314만1670명으로 집계됐다. 이어 메타 뮤즈(Meta Muse)가 172만7001명, 에이닷올이 119만7384명으로 뒤를 이었다. 버드는 90만628명, 이음큐브는 46만5951명, 클로드 듀엣(Claude...",
-      "pubDate": "Tue, 29 Dec 2026 17:02:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "삼성 SSAFY 15기 수료식…로봇팔부터 엔비디아 GPU까지 지원",
-      "link": "https://biz.heraldcorp.com/article/10983107?ref=naver",
-      "description": "더불어 15기부터 교육생이 프로젝트 수행 과정에서 최신 AI 코딩 도구 ‘클로드 코드(Claude Code)’를 활용할 수 있도록 지원했다. 이 덕에 프로그래밍 경험이 적은 비전공 교육생도 AI와의 협업을 통해 실제 앱...",
-      "pubDate": "Tue, 29 Dec 2026 17:01:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "삼성 SSAFY 누적 취업자 1만명 돌파…15기 수료식 개최",
-      "link": "https://www.press9.kr/news/articleView.html?idxno=91138",
-      "description": "15기부터는 모든 교육생에게 AI 코딩 도구 클로드 코드(Claude Code) 사용도 지원했다. 자연어로 작업을 지시하면 AI가 코드를 작성하고 오류를 수정하는 방식으로, 프로그래밍 경험이 적은 교육생도 AI와 협업해 앱...",
-      "pubDate": "Tue, 29 Dec 2026 17:00:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "\"삼성표 인재 양성 통했다\"⋯SSAFY 누적 취업자 1만명 돌파",
-      "link": "http://www.inews24.com/view/9992962",
-      "description": "교육생 전원에게 에이전틱 AI 기반 코딩 도구인 '클로드 코드(Claude Code)' 사용을 지원하며 개발 역량을 높였다. 기업 현장에서 요구하는 실무 역량을 강화하기 위해 30여개 기업과 연계한 AI 프로젝트도 진행했다....",
-      "pubDate": "Tue, 29 Dec 2026 17:00:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "공공시설 10곳 중 3곳 경기도에… 시설 확충 이면엔 '운영비 부담'",
-      "link": "https://www.joongboo.com/news/articleView.html?idxno=363746503",
-      "description": "사진=ChatGPT 경기도에 전국 대형 공공시설물의 30%가량이 집중된 것으로 나타났다. 주민들의 문화·체육·복지 수요에 맞춰 공공시설 확충이 이뤄지고 있지만, 건립 이후 발생하는 운영비와 유지관리비는 지방재정의...",
-      "pubDate": "Tue, 29 Dec 2026 16:32:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "Mining Malware Targets Credentials for AI Coding Tools",
-      "link": "https://econotimes.com/Mining-Malware-Targets-Credentials-for-AI-Coding-Tools-1790374",
-      "description": "can also run cryptocurrency mining software when an infected computer is idle. Earlier in the campaign, ChatGPT recommended fraudulent download links that led to cryptocurrency mining software.",
-      "pubDate": "Tue, 29 Dec 2026 16:30:00 +0900",
-      "relativeTime": "1시간 전",
-      "hot": false
-    },
-    {
-      "title": "인천 서구도서관, AI 활용해 이용자 편의·업무 효율 높여",
-      "link": "https://www.jasm.co.kr/news/view/329422/?sc=Naver",
-      "description": "서구도서관은 인공지능 활용 업무 개선 전담팀(TF)을 구성하고 챗지피티(ChatGPT), 노트북엘엠(NotebookLM), 클로드(Claude) 등 다양한 생성형 인공지능을 활용해 ▲AI 도서관 안내 챗봇 ‘누리봇’ ▲AI 수서 지원 웹앱...",
-      "pubDate": "Tue, 29 Dec 2026 15:56:00 +0900",
-      "relativeTime": "2시간 전",
-      "hot": false
-    },
-    {
-      "title": "반도체에 웃고 울었던 코스피…증권가, 내년 전력·은행·산업용 AI 주목",
-      "link": "https://www.greened.kr/news/articleView.html?idxno=358892",
-      "description": "[출처=ChatGPT 생성형 이미지]  올해 반도체에 웃고 울었던 국내 증시가 내년에는 주도주 다변화를 이룰 수 있을지 관심이 쏠린다. 증권가는 글로벌 인공지능(AI) 인프라 투자 확대에 따른 반도체 업황을 여전히...",
-      "pubDate": "Tue, 29 Dec 2026 15:08:00 +0900",
-      "relativeTime": "3시간 전",
-      "hot": false
-    },
-    {
-      "title": "두쫀쿠부터 머랭롤까지...2026 대한민국 음식 유행",
-      "link": "https://cooknchefnews.com/news/view/1065587036149313",
-      "description": "이미지 생성: ChatGPT (OpenAI) 제공 / Cook&Chef 제작 1월, 디저트 열풍의 시작 '두바이 쫀득 쿠키' 두바이 쫀득 쿠키(두쫀쿠)는 피스타치오 크림과 카다이프를 섞은 속재료를 마시멜로 반죽으로 감싼 디저트다. 바삭한...",
-      "pubDate": "Tue, 29 Dec 2026 15:06:00 +0900",
-      "relativeTime": "3시간 전",
-      "hot": false
-    },
-    {
-      "title": "세종대 구영현 교수, AI 농업 기술 발전 공로로 농촌진흥청장상 수상",
-      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176339",
-      "description": "같은 평가에서 ChatGPT는 46.5%, Gemini는 37.0%에 그쳐, 특화 데이터 기반 모델이 범용 생성형 AI보다 두 배 안팎 높은 판별력을 보였다. 성능 향상의 배경에는 체계적인 데이터 인프라 구축이 자리하고 있다. 연구팀은...",
-      "pubDate": "Tue, 29 Dec 2026 14:50:00 +0900",
-      "relativeTime": "3시간 전",
-      "hot": false
-    },
-    {
-      "title": "[2027 정시/세경대학교] 전공 역량부터 취·창업까지… 학생 미래 설계 ...",
-      "link": "https://news.unn.net/news/articleView.html?idxno=602983",
-      "description": "스마트폰 활용부터 ChatGPT의 이해와 활용까지 실생활과 직업 현장에서 필요한 디지털 역량을 다뤘다. 당초 목표인 80명을 넘어 총 93명이 참여했으며, 만족도 조사에서도 5점 만점에 4.48점을 기록했다. 성인학습자의...",
-      "pubDate": "Tue, 29 Dec 2026 14:46:00 +0900",
-      "relativeTime": "3시간 전",
-      "hot": false
-    },
-    {
-      "title": "영국 금융당국, AI 에이전트에 고객의 은행 비밀번호 공유하지 말라고 ...",
-      "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=75226",
-      "description": "오픈AI의 ChatGPT Dots와 메타의 Muse 등 주요 제품이 출시되면서 개인용 AI 에이전트의 인기가 높아졌다. FCA에 따르면 개인용 AI 에이전트를 사용해 본 비율은 18~24세에서 약 3분의 1로, 전체 성인의 16%보다 높았다. FCA는...",
-      "pubDate": "Tue, 29 Dec 2026 14:18:00 +0900",
-      "relativeTime": "3시간 전",
-      "hot": false
-    },
-    {
-      "title": "[단독] '서울대마저 책 안 읽나' 올해 서울대 도서 대출 23만회 '2016년 이...",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=645325",
-      "description": "서울대는 6월 학내에 ChatGPT Edu를 도입했다. 서울대 공대가 10월 공개한 교수 110명 설문에서는 55.5%가 학생들이 자료 탐색 없이 AI에 전적으로 의존한다고 봤다. 학생들이 직접 자료를 탐색하기보다 AI에 의존해...",
-      "pubDate": "Tue, 29 Dec 2026 14:12:00 +0900",
-      "relativeTime": "3시간 전",
-      "hot": false
-    },
-    {
-      "title": "'오사카 게임 던전' 주최자가 말하는 AI 시대의 인디 게임",
-      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63561",
-      "description": "앞으로는 게임 엔진조차 사용하지 않고, Claude나 ChatGPT만으로 만들어 자신의 사이트에 공개하는 층도 늘어날 것 같네요. 4Gamer: 지금까지는 개발 기간이 길었기 때문에, 전시회에 출품해 피드백을 받고, 다시 만들어...",
-      "pubDate": "Tue, 29 Dec 2026 13:54:00 +0900",
-      "relativeTime": "4시간 전",
-      "hot": false
-    },
-    {
-      "title": "[맘스포텐] 끝에서 쓰는 육아휴직 이야기",
-      "link": "https://www.lifein.news/news/articleView.html?idxno=20642",
-      "description": "이러면 안 되겠다는 생각에 도서관으로 출근도 해보고, ChatGPT에게 생산성을 높이는 일일 루틴을 짜달라고도 해봤다. 하지만 무언가 계속하고는 있는데도 길을 헤매는 기분이었고, 남은 시간이 줄어든다는 조급함만...",
-      "pubDate": "Tue, 29 Dec 2026 12:02:00 +0900",
-      "relativeTime": "6시간 전",
-      "hot": false
-    },
-    {
-      "title": "[Ai GPT 선정] 2026 혈우사회 10대 뉴스…혈우병 B 피하주사 시대 개막",
-      "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46567",
-      "description": "헤모라이프는 연말을 맞아 오픈AI의 ChatGPT에 2026년 한국 혈우사회 10대 뉴스 선정을 의뢰했다. ChatGPT는 12월 28일 현재 확인한 공식 자료와 관련 보도를 바탕으로 환우들의 치료 환경과 경제적 부담, 의료제도 및...",
-      "pubDate": "Tue, 29 Dec 2026 11:30:00 +0900",
-      "relativeTime": "6시간 전",
+      "relativeTime": "9시간 전",
       "hot": false
     }
   ]
